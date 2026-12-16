@@ -1,0 +1,158 @@
+[
+ {
+  "id": "n15",
+  "date": "2026-12-04",
+  "agency": "TxDOT",
+  "headline": "TxDOT updates its projected consultant contracts list on Dec 4, 2026: 26 contracts, none in the Dallas or Fort Worth districts",
+  "why": "This is the first copy the watch has, so every contract is listed; later updates will list only what was added, dropped off, moved up or moved back. Eight CEI contracts lead the list, and none are for program management.",
+  "state": "Projected list",
+  "url": "https://www.txdot.gov/business/peps.html",
+  "src": "TxDOT PEPS page",
+  "pm": false,
+  "changes_label": "On the Dec 4 list",
+  "changes": "CEI, Atlanta: SL 390 (IH 369 new location), Harrison County (Dec 2026)\nCEI, Bryan: IH 45 Segment 2B (Dec 2026)\nCEI, Houston: IH 69, SH 288 to Spur 527 (NHHIP Segment 3A) (Dec 2026)\nCEI, Houston: NHHIP Segment 3C-3, IH 10 west of White Oak Bayou to McKee (Dec 2026)\nCEI, Yoakum: US 59 (future IH 69), CR 456 to BU 59 north of El Campo (Dec 2026)\nCEI, Beaumont: SH 99, expand from 2 to 4 toll lanes (Mar 2027)\nCEI, Houston: I-45/SH 99 B-1 interchange (Mar 2027)\nCEI, Tyler: SH 42, IH 20 to US 80 (Jun 2027)\nGEC, Houston: SH 99 Segment C-1, Fort Bend County (Jun 2027)\nOVTI, Houston: NHHIP Segment 3C-2 (Mar 2027)\nMaterials, Materials and Tests Division: Contractor option to Item 6 (Dec 2026, 4 contracts, max value $75K)\nMaterials, Materials and Tests Division: Asphalt binder quality monitoring (Dec 2026, max value $5M)\nMaterials, Materials and Tests Division: Asphalt binder sampling and testing (Mar 2027, max value $3M)\nEngineering, Materials and Tests Division: Equipment calibration (Jun 2027, 2 contracts, max value $3M)\nPS&E, San Antonio: FM 3009 realignment, UPRR/FM 78 grade separation (Sep 2026)\nPS&E, Corpus Christi: US 59, Live Oak/Bee County line to east of IH 37 and to FM 351 (Mar 2027)\nEngineering, Project Finance and Toll Operations: Toll planning, engineering and oversight (Dec 2026, 2 contracts, max value $7.5M)\nProcurement engineering, Alternative Delivery Division: Procurement engineering for alternative delivery (Dec 2026, 2 contracts, max value $20M)\nTraffic, El Paso: Traffic engineering and ITS (Dec 2026, 3 contracts, max value $3M)\nArchitecture, Support Services: Statewide facility condition assessment, including ferries (Mar 2027, max value $11.5M)\nBridge inspection, Bridge Division: NSTM, tunnel and complex bridge inspection (Mar 2027, 4 contracts, max value $15M)\nEngineering, Pharr: Los Tomates border safety inspection facility, Brownsville (Mar 2027)\nEngineering, Traffic Safety Division: Statewide TMC systems (Mar 2027, max value $5M)\nHydraulics, Houston: Hydraulics services (Mar 2027, 5 contracts, max value $5M)\nEngineering, Construction Division: Claims reports, CPM scheduling and expert witness (Jun 2027, 3 contracts, max value $2M)\nEngineering, Fleet Operations: Vehicle mechanical and structural engineering (Jun 2027, max value $500K)"
+ },
+ {
+  "id": "n2",
+  "date": "2026-12-12",
+  "agency": "Dallas Love Field",
+  "headline": "Council doubles Love Field borrowing to $300M, news report says",
+  "why": "Building B design starts Jan 2027, with construction Oct 2027 to May 2028.",
+  "state": "News report",
+  "url": "https://dallasexpress.com/city/dallas-love-field-plans-a-5000-space-garage-who-pays-for-the-makeover/",
+  "src": "Dallas Express",
+  "pm": false
+ },
+ {
+  "id": "n3",
+  "date": "2026-12-10",
+  "agency": "NCTCOG RTC",
+  "headline": "Regional council takes up IH 30 pedestrian caps for the downtown Mavericks district",
+  "why": "$200K in regional money to plan and design the caps; also a $5M loan to Aledo to move utilities ahead of FM 1187 widening.",
+  "state": "On agenda",
+  "url": "https://www.dallascounty.org/Assets/uploads/docs/county-clerk/official-legal-notices/12-10-2026%20Regional%20Transportation%20Council%20Meeting.pdf",
+  "src": "RTC agenda",
+  "pm": false
+ },
+ {
+  "id": "n4",
+  "date": "2026-12-09",
+  "agency": "Dallas Love Field",
+  "headline": "Council takes up Building B design, testing, pavement and a $300M borrowing program",
+  "why": "Brown Reynolds Watford design about $1.06M; Raba Kistner testing $1.0M; Michael Baker pavement about $1.08M.",
+  "state": "On agenda",
+  "url": "https://dallascityhall.com/government/citysecretary/DCH%20Documents/resources/Agenda-Stamped-12092026.pdf",
+  "src": "Dallas council agenda",
+  "pm": false
+ },
+ {
+  "id": "n5",
+  "date": "2026-12-09",
+  "agency": "NTTA",
+  "headline": "NTTA special board meeting is an overview session",
+  "why": "Only introductions and an operations overview; regular December board date still not posted.",
+  "state": "Meeting held",
+  "url": "https://www.dallascounty.org/Assets/uploads/docs/county-clerk/official-legal-notices/12-09-2026%20North%20Texas%20Tollway%20Authority%20Board%20of%20Directors%20Special%20Meeting.pdf",
+  "src": "NTTA special meeting agenda",
+  "pm": false
+ },
+ {
+  "id": "n6",
+  "date": "2026-12-08",
+  "agency": "City of Fort Worth",
+  "headline": "Fort Worth council lines up $56M in CMAR work and a bond engineering bench",
+  "why": "Steele & Freeman $32.8M for the MLK aquatics center; Linbeck +$23.2M at 200 Texas St; five firms for 2026 bond staff support; TxDOT funding up to $24.5M for E. Altamesa-Sublett.",
+  "state": "On agenda, result unconfirmed",
+  "url": "https://www.fortworthtexas.gov/files/assets/public/v/1/city-secretary/documents/calendar/2026-agendas/city-council/evening-zoning/12-08-2026-council-meeting.pdf",
+  "src": "Fort Worth council agenda",
+  "pm": false
+ },
+ {
+  "id": "n7",
+  "date": "2026-12-08",
+  "agency": "City of Dallas",
+  "headline": "Dallas water contracts head to the Jan 13 council",
+  "why": "Includes up to about $5.0M more CM services for Carollo at three water treatment plants.",
+  "state": "Scheduled",
+  "url": "https://dallascityhall.com/government/citysecretary/DCH%20Documents/resources/12082026-TRNI-Agenda.pdf",
+  "src": "Dallas committee agenda",
+  "pm": false
+ },
+ {
+  "id": "n8",
+  "date": "2026-12-03",
+  "agency": "TWDB",
+  "headline": "State approves $580M in water supply grants; seven DFW-area utilities get $305M",
+  "why": "$55M each to NTMWD, TRWD and Fort Worth; $35M each to Upper Trinity, Arlington, Denton and Garland.",
+  "state": "Approved",
+  "url": "https://smartwatermagazine.com/news/smart-water-magazine/texas-water-development-board-approves-us579-9m-in-grants-for-18-water-supply-and-infrastructure-projects",
+  "src": "Smart Water Magazine",
+  "pm": false
+ },
+ {
+  "id": "n9",
+  "date": "2026-12-03",
+  "agency": "Trinity River Authority",
+  "headline": "TRA board takes up Red Oak Creek Phase II early work and materials testing",
+  "why": "Archer Western about $32.0M; Raba Kistner $2.0M for testing.",
+  "state": "On agenda, result not posted",
+  "url": "https://cms9files.revize.com/trinityriverauth/documents_center/board/agendas/2026/12-3-26_BOD_AGENDA.pdf",
+  "src": "TRA board agenda",
+  "pm": false
+ },
+ {
+  "id": "n10",
+  "date": "2026-12-03",
+  "agency": "NTTA",
+  "headline": "NTTA committee reviews 2027 work authorizations for its engineering consultants",
+  "why": "Includes the general engineering and construction engineering consultants, plus Sam Rayburn drainage and Plano maintenance center work.",
+  "state": "On agenda",
+  "url": "https://www.dallascounty.org/Assets/uploads/docs/county-clerk/official-legal-notices/12-03-2026%20North%20Texas%20Tollway%20Authority%20CSPOC%20Agenda.pdf",
+  "src": "NTTA committee agenda",
+  "pm": false
+ },
+ {
+  "id": "n11",
+  "date": "2026-12-03",
+  "agency": "City of Denton",
+  "headline": "Denton approves $317M second phase of Pecan Creek plant expansion",
+  "why": "Sundt Construction; the first phase was $92M.",
+  "state": "Approved",
+  "url": "https://communityimpact.com/denton/government/denton-oks-317m-contract-for-second-phase-of-wastewater-plant-expansion/",
+  "src": "Community Impact",
+  "pm": false
+ },
+ {
+  "id": "n12",
+  "date": "2026-12-01",
+  "agency": "City of Dallas",
+  "headline": "Dallas and the Mavericks announce a $3.2B downtown arena district",
+  "why": "City-owned arena, deck park, City Plaza and garages; term sheet signed: owner's rep and CM work ahead.",
+  "state": "Announced",
+  "url": "https://dallascityhall.com/city-of-dallas-and-dallas-mavs/DCH%20Documents/Final_Entertainment_District_Press_Release.pdf",
+  "src": "City press release",
+  "pm": true
+ },
+ {
+  "id": "n13",
+  "date": "2026-11-05",
+  "agency": "NTTA",
+  "headline": "NTTA committee takes up advertising the Dallas North Tollway widening",
+  "why": "IH 635 to Bush Turnpike construction; CEI likely follows.",
+  "state": "On committee agenda",
+  "url": "https://www.dallascounty.org/Assets/uploads/docs/county-clerk/official-legal-notices/11-5-2026%20North%20Texas%20Tollway%20Authority%20Customer%20Service,%20Projects,%20-%20Operations%20Committee%20Meeting.pdf",
+  "src": "NTTA committee agenda",
+  "pm": false
+ },
+ {
+  "id": "n14",
+  "date": "2026-11-05",
+  "agency": "DFW Airport",
+  "headline": "DFW raises landside PM/CM contract to $55M; new award expected June 2027",
+  "why": "Sets up a new project and construction management procurement in 2027.",
+  "state": "On board agenda",
+  "url": "https://apps.dfwairport.com/board/doc.php?docid=149016&date=Nov%205,%202026",
+  "src": "DFW board agenda",
+  "pm": true
+ }
+]

@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>North Texas Agency Watch: CM/CEI</title>
+<meta name="description" content="Upcoming construction management, CEI, OVTI and program management work from North Texas public agencies, with links to each source.">
+<style>
+:root{--color-bg:#f7f6f2;--color-panel:#ffffff;--color-fg:#1f1e1b;--color-fg-muted:#62605a;--color-border-line:#e3e0d8;--color-accent:#c2410c;--color-ok:#2f855a;--color-warn:#b45309;--color-bad:#c53030;
+--font-anthropic-serif:Georgia,"Times New Roman",serif;--font-anthropic-sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+--cds-font-size-caption:13px;--cds-font-size-body:15px;--cds-font-size-heading:20px;--cds-font-size-title:28px;--cds-font-weight-medium:600;
+--cds-gap-xs:4px;--cds-gap-sm:8px;--cds-gap-md:12px;--cds-gap-xl:28px;--cds-pad-sm:6px;--cds-pad-md:10px;--cds-pad-lg:16px;--cds-radius:10px}
+@media (prefers-color-scheme:dark){:root{--color-bg:#1a1916;--color-panel:#242320;--color-fg:#ecebe6;--color-fg-muted:#a9a69e;--color-border-line:#3a3833;--color-accent:#f08a4b}}
+html{background:var(--color-bg);color:var(--color-fg)}
+body{margin:0;padding:24px 16px 48px;font-family:var(--font-anthropic-sans);font-size:var(--cds-font-size-body);line-height:1.45}
+a{color:inherit}
+.ed-wrap{max-width:1240px;margin:0 auto}
+.dash-skeleton{min-height:80px;border-radius:var(--cds-radius);background:linear-gradient(90deg,var(--color-panel),var(--color-border-line),var(--color-panel));background-size:200% 100%;animation:sk 1.4s ease infinite}
+@keyframes sk{0%{background-position:200% 0}100%{background-position:-200% 0}}
+
+.ed-wrap{font-family:var(--font-anthropic-sans);color:var(--color-fg);display:flex;flex-direction:column;gap:var(--cds-gap-xl)}
+.ed-head h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0}
+.ed-lede{color:var(--color-fg-muted);margin:var(--cds-gap-xs) 0 0}
+.ed-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:var(--cds-gap-md)}
+.ed-kpi{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg)}
+.ed-kpi b{display:block;font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);font-variant-numeric:tabular-nums}
+.ed-kpi span{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.ed-sec h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0}
+.ed-asof{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:2px 0 var(--cds-gap-md)}
+.ed-cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,360px);gap:var(--cds-gap-xl);align-items:start}
+.ed-main,.ed-side{display:flex;flex-direction:column;gap:var(--cds-gap-xl);min-width:0}
+.ed-side .ed-item{grid-template-columns:78px minmax(0,1fr);gap:var(--cds-gap-sm)}
+.ed-side .ed-hl{font-size:var(--cds-font-size-body);font-family:var(--font-anthropic-serif)}
+@media (max-width:820px){.ed-cols{grid-template-columns:1fr}}
+.ed-list{display:flex;flex-direction:column;gap:var(--cds-gap-sm);min-height:120px}
+.ed-item{display:grid;grid-template-columns:118px minmax(0,1fr);gap:var(--cds-gap-md);background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-md)}
+.ed-when{font-variant-numeric:tabular-nums;font-weight:var(--cds-font-weight-medium)}
+.ed-tag{display:inline-block;margin-top:4px;font-size:var(--cds-font-size-caption);border:1px solid var(--color-border-line);border-radius:999px;padding:0 8px;color:var(--color-fg-muted)}
+.ed-tag.due{color:var(--color-warn);border-color:var(--color-warn)}
+.ed-tag.vote{color:var(--color-ok);border-color:var(--color-ok)}
+.ed-ag{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);text-transform:uppercase;letter-spacing:.03em}
+.ed-ttl{font-weight:var(--cds-font-weight-medium);margin:2px 0}
+.ed-st{font-size:var(--cds-font-size-caption);color:var(--color-fg)}
+.ed-nt{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-top:2px}
+.ed-news{display:flex;flex-direction:column;min-height:120px}
+.ed-story{padding:var(--cds-pad-sm) 0;border-bottom:1px solid var(--color-border-line)}
+.ed-story:last-child{border-bottom:0}
+.ed-chg{margin:6px 0 2px;font-size:var(--cds-font-size-caption)}
+.ed-chg summary{cursor:pointer;color:var(--color-fg);font-weight:var(--cds-font-weight-medium)}
+.ed-chg ul{margin:4px 0 0;padding-left:18px;color:var(--color-fg-muted);line-height:1.5}
+#news .ed-story:first-child .ed-hl{font-size:calc(var(--cds-font-size-heading) * 1.35)}
+#news .ed-story:first-child{padding-top:0}
+.ed-dl{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.ed-hl{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-heading);margin:2px 0;line-height:1.25}
+.ed-why{font-size:var(--cds-font-size-body);color:var(--color-fg-muted)}
+.ed-tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:var(--cds-gap-md);min-height:120px}
+.ed-tile{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);display:flex;flex-direction:column;gap:6px}
+.ed-dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;background:var(--color-fg-muted)}
+.ed-dot.ok{background:var(--color-ok)}.ed-dot.warn{background:var(--color-warn)}.ed-dot.bad{background:var(--color-bad)}
+.ed-tn{font-weight:var(--cds-font-weight-medium)}
+.ed-sm{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.ed-last{font-size:var(--cds-font-size-caption)}
+.ed-foot{border-top:1px solid var(--color-border-line);padding-top:var(--cds-pad-md);font-size:11px;line-height:1.5;color:var(--color-fg-muted)}
+.ed-foot h3{font-size:11px;font-weight:var(--cds-font-weight-medium);margin:0 0 4px;color:var(--color-fg-muted)}
+.ed-foot p{margin:0 0 6px}
+.ed-foot a{color:inherit}
+.ed-src{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-top:4px}
+.ed-src a{color:var(--color-fg-muted);text-decoration:underline;text-underline-offset:2px}
+.ed-pipes{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:var(--cds-gap-md);min-height:120px}
+.ed-pipe{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);display:flex;flex-direction:column;gap:6px}
+.ed-pipe ul{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-direction:column}
+.ed-pipe li{padding:6px 0;border-top:1px solid var(--color-border-line)}
+.ed-pi{font-size:var(--cds-font-size-body);color:var(--color-fg);text-decoration:none}
+a.ed-pi:hover{text-decoration:underline}
+.ed-pm{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);font-variant-numeric:tabular-nums}
+.ed-gaps{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:var(--cds-gap-md) 0 0;line-height:1.5}
+.ed-gaps a{color:inherit}
+.ed-list:not(.ed-open) > .ed-item:nth-of-type(n+6){display:none}
+.ed-more{align-self:flex-start;font:inherit;font-size:var(--cds-font-size-caption);color:var(--color-fg);background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:999px;padding:4px 14px;cursor:pointer}
+.ed-more:hover{border-color:var(--color-fg-muted)}
+.ed-list.ed-open .ed-m1,.ed-list:not(.ed-open) .ed-m2{display:none}
+.ed-ph{display:flex;align-items:center;gap:10px}
+.ed-badge{flex:none;min-width:44px;height:44px;padding:0 6px;box-sizing:border-box;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:var(--cds-font-weight-medium);letter-spacing:.04em;line-height:1.1;text-align:center;color:var(--color-fg);background:var(--color-bg,transparent);border:1px solid var(--color-border-line)}
+.ed-lst{font-size:var(--cds-font-size-caption);display:flex;flex-direction:column;gap:2px;padding:6px 0 0;border-top:1px solid var(--color-border-line)}
+.ed-lst a{color:var(--color-fg);text-decoration:underline;text-underline-offset:2px}
+.ed-bas{display:inline-block;font-size:10px;letter-spacing:.02em;border-radius:999px;padding:0 7px;margin-left:6px;vertical-align:1px;color:var(--color-fg-muted);border:1px dashed currentColor}
+.ed-pmt{display:inline-block;font-size:10px;font-weight:var(--cds-font-weight-medium);letter-spacing:.04em;border-radius:999px;padding:0 7px;margin-left:6px;vertical-align:1px;color:var(--color-accent,var(--color-fg));border:1px solid currentColor}
+.ed-when + .ed-tag + .ed-pmt{margin-left:0;margin-top:4px;display:table}
+.ed-err{color:var(--color-bad);font-size:var(--cds-font-size-caption)}
+
+/* design pass */
+.ed-none{list-style:none;color:var(--color-fg-muted);font-style:italic}
+.ed-wrap{--ed-r:14px;--ed-sh:0 1px 2px rgb(0 0 0 / .06),0 6px 18px rgb(0 0 0 / .06);--ed-acc:#2f6fdb;gap:28px}
+.ed-head{position:relative;overflow:hidden;border-radius:18px;padding:26px 28px 22px;border:1px solid var(--color-border-line);background:linear-gradient(120deg,color-mix(in srgb,var(--ed-acc) 16%,var(--color-panel)) 0%,var(--color-panel) 55%,color-mix(in srgb,#0f9d8a 12%,var(--color-panel)) 100%);box-shadow:var(--ed-sh)}
+.ed-head::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:linear-gradient(180deg,var(--ed-acc),#0f9d8a)}
+.ed-kick{font-size:11px;font-weight:var(--cds-font-weight-medium);letter-spacing:.12em;text-transform:uppercase;color:var(--ed-acc);margin:0 0 6px}
+.ed-head h1{font-size:calc(var(--cds-font-size-title) * 1.25);line-height:1.1;letter-spacing:-.01em}
+.ed-lede{font-size:var(--cds-font-size-body);color:var(--color-fg);opacity:.85;margin-top:8px}
+.ed-hmeta{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.ed-hchip{display:inline-flex;align-items:center;gap:6px;font-size:var(--cds-font-size-caption);padding:3px 10px;border-radius:999px;background:color-mix(in srgb,var(--color-panel) 70%,transparent);border:1px solid var(--color-border-line);color:var(--color-fg)}
+.ed-hchip i{width:7px;height:7px;border-radius:50%;background:var(--color-ok)}
+.ed-sec h2{font-family:var(--font-anthropic-serif);font-weight:400;font-size:calc(var(--cds-font-size-heading) * 1.2);display:flex;align-items:center;gap:10px}
+.ed-sec h2::before{content:"";width:4px;height:1.05em;border-radius:3px;background:var(--ed-acc)}
+#imminent h2::before{background:#c2410c}
+#pipelines h2::before{background:#0f9d8a}
+#watches h2::before{background:#7c3aed}
+.ed-side{position:sticky;top:12px}
+.ed-side #imminent{background:color-mix(in srgb,#c2410c 5%,var(--color-panel));border:1px solid var(--color-border-line);border-radius:18px;padding:18px;box-shadow:var(--ed-sh)}
+.ed-item,.ed-pipe,.ed-tile,.ed-kpi{border-radius:var(--ed-r);box-shadow:var(--ed-sh);transition:box-shadow .15s ease,transform .15s ease}
+.ed-item:hover,.ed-pipe:hover,.ed-tile:hover{box-shadow:0 2px 4px rgb(0 0 0 / .08),0 10px 26px rgb(0 0 0 / .09);transform:translateY(-1px)}
+.ed-item{border-left:4px solid var(--ag,var(--color-border-line))}
+.ed-ag{color:var(--ag,var(--color-fg-muted));font-weight:var(--cds-font-weight-medium)}
+.ed-ttl{font-size:var(--cds-font-size-body);line-height:1.3}
+.ed-when{font-size:var(--cds-font-size-caption)}
+.ed-tag{font-weight:var(--cds-font-weight-medium);border:0;padding:1px 9px;background:color-mix(in srgb,var(--color-fg-muted) 14%,transparent)}
+.ed-tag.due{color:#fff;background:#c2410c}
+.ed-tag.vote{color:#fff;background:#15803d}
+.ed-tag.watch,.ed-tag.news{color:#fff;background:#2f6fdb}
+.ed-news{gap:12px}
+.ed-story{position:relative;background:var(--color-panel);border:1px solid var(--color-border-line);border-left:4px solid var(--ag,var(--ed-acc));border-radius:var(--ed-r);padding:14px 16px;box-shadow:var(--ed-sh)}
+.ed-story:last-child{border-bottom:1px solid var(--color-border-line)}
+#news .ed-story:first-child{padding:20px 22px;background:linear-gradient(135deg,color-mix(in srgb,var(--ag,var(--ed-acc)) 10%,var(--color-panel)),var(--color-panel) 70%)}
+#news .ed-story:first-child .ed-hl{font-size:calc(var(--cds-font-size-heading) * 1.5);line-height:1.15}
+.ed-dl{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.ed-dl .ed-dag{font-weight:var(--cds-font-weight-medium);color:var(--ag,var(--color-fg))}
+.ed-chip{display:inline-block;font-size:10.5px;font-weight:var(--cds-font-weight-medium);letter-spacing:.02em;padding:1px 9px;border-radius:999px;color:var(--chip,var(--color-fg-muted));background:color-mix(in srgb,var(--chip,var(--color-fg-muted)) 14%,transparent)}
+.ed-chip.s-ok{--chip:#15803d}.ed-chip.s-agenda{--chip:#2f6fdb}.ed-chip.s-held{--chip:#7c3aed}.ed-chip.s-list{--chip:#b45309}.ed-chip.s-news{--chip:#be185d}.ed-chip.s-open{--chip:#6b7280}
+.ed-hl{margin:6px 0 4px}
+.ed-why{line-height:1.5}
+.ed-pipes{gap:16px}
+.ed-pipe{border-top:4px solid var(--ag,var(--color-border-line))}
+.ed-badge{color:#fff;background:var(--ag,var(--color-fg-muted));border:0;border-radius:12px;box-shadow:inset 0 -2px 0 rgb(0 0 0 / .15)}
+.ed-pipe li{border-top-color:color-mix(in srgb,var(--color-border-line) 70%,transparent)}
+.ed-pi{font-weight:var(--cds-font-weight-medium)}
+.ed-pmt{color:#fff;background:#7c3aed;border-color:#7c3aed}
+.ed-tiles{gap:16px}
+.ed-tile{border-top:4px solid #7c3aed}
+.ed-dot{box-shadow:0 0 0 3px color-mix(in srgb,currentColor 0%,transparent)}
+.ed-kpis{gap:16px}
+.ed-kpi{position:relative;overflow:hidden;border-top:4px solid var(--k,var(--ed-acc))}
+.ed-kpi:nth-child(1){--k:#c2410c}.ed-kpi:nth-child(2){--k:#b45309}.ed-kpi:nth-child(3){--k:#2f6fdb}.ed-kpi:nth-child(4){--k:#7c3aed}
+.ed-kpi b{font-size:calc(var(--cds-font-size-title) * 1.35);color:var(--k)}
+.ed-more{background:var(--color-panel);box-shadow:var(--ed-sh)}
+.ed-chg summary{color:var(--ag,var(--ed-acc))}
+.ed-chg ul{columns:2 260px;column-gap:24px}
+.ed-chg li{break-inside:avoid;margin-bottom:2px}
+.ed-foot{border-top:0;background:color-mix(in srgb,var(--color-fg-muted) 6%,transparent);border-radius:var(--ed-r);padding:16px 18px}
+@media (max-width:820px){.ed-side{position:static}.ed-head{padding:20px}}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+<script>
+(function(){
+  var FILES = {imminent:'imminent.json', news:'news.json', pipeline:'pipeline.json'};
+  var store = {}, draws = [];
+  Object.keys(FILES).forEach(function(k){ store[k] = {status:'loading', data:null}; });
+  window.dash = {
+    data: function(id){ return store[id] || {status:'missing', data:null}; },
+    draw: function(name, fn){ draws.push([name, fn]); }
+  };
+  function run(){ draws.forEach(function(p){ document.querySelectorAll('[data-draw="' + p[0] + '"]').forEach(function(el){ try { p[1](el); } catch(e){ console.error(p[0], e); } }); }); }
+  window.addEventListener('DOMContentLoaded', function(){
+    run();
+    Promise.all(Object.keys(FILES).map(function(k){
+      return fetch(FILES[k], {cache:'no-cache'}).then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
+        .then(function(j){ store[k] = {status:'ok', data:j}; }, function(){ store[k] = {status:'error', data:null}; });
+    })).then(run);
+  });
+})();
+</script>
+</head>
+<body>
+<div class="ed-wrap">
+  <header class="ed-head" id="top">
+    <p class="ed-kick">Program Management, CM, CEI and Testing Pursuits</p>
+    <h1>North Texas Agency Watch: CM/CEI</h1>
+    <p class="ed-lede" data-draw="lede">—</p>
+    <div class="ed-hmeta">
+      <span class="ed-hchip"><i></i>Last Checked <span data-draw="hdr-asof" data-source="imminent">—</span></span>
+      <span class="ed-hchip">Newest Agency Item <span data-draw="hdr-news" data-source="news">—</span></span>
+    </div>
+  </header>
+
+  <div class="ed-cols">
+    <div class="ed-main">
+    <section class="ed-sec" id="news">
+      <h2>Agency News</h2>
+      <p class="ed-asof">From agency meetings, bid portals and news reports, newest first. PM marks program or project management news. Newest item <span data-draw="asof-news">—</span>.</p>
+      <div class="ed-news dash-skeleton" data-draw="news" data-source="news"></div>
+    </section>
+
+    <section class="ed-sec" id="pipelines">
+      <h2>Agency Pipelines</h2>
+      <p class="ed-asof">Only construction management (CM), CEI, OVTI and program management (PM) items from each agency's own capital plan or projected contracts list, each with its schedule, soonest wave or date first. Agencies are in alphabetical order. Each item links to the list it came from. Construction manager at risk contracts are left out because they go to contractors.</p>
+      <div class="ed-pipes dash-skeleton" data-draw="pipelines" data-source="pipeline"></div>
+      <p class="ed-gaps"><b>Lists with gaps.</b> TxDOT: the card uses the Dec 4, 2026 projected contracts list, which has no Dallas or Fort Worth district contracts and no program management contracts. DFW Airport: its online buying plan shows no entries right now, so the card above uses the board agenda instead. Dallas County: it posted a newer projected solicitations list on Oct 12, 2026, only as a spreadsheet, so the card still uses the May list. Items tagged <i>News report</i> come from news coverage, not an agency list, and no solicitation is posted for them yet.<br><b>Not added yet.</b> Arlington, Plano, Irving, Garland, Frisco, McKinney, Denton and the other cities; Tarrant, Collin and Denton counties; DART, Trinity Metro and DCTA; NCTCOG; TRWD; Upper Trinity Regional Water District.</p>
+    </section>
+    </div>
+
+    <aside class="ed-side">
+    <section class="ed-sec" id="imminent">
+      <h2>Contract Advertisements</h2>
+      <p class="ed-asof">Program management (PM), CM, CEI and testing work, soonest first; the first five show until you press More. Last checked <span data-draw="asof-imm">—</span>.</p>
+      <div class="ed-list dash-skeleton" data-draw="imminent" data-source="imminent"></div>
+    </section>
+    </aside>
+  </div>
+
+  <section class="ed-kpis" id="kpis" aria-label="At a glance">
+    <div class="ed-kpi"><b data-draw="k-open" data-source="imminent">—</b><span>Open Solicitations</span></div>
+    <div class="ed-kpi"><b data-draw="k-30" data-source="imminent">—</b><span>Dates in the Next 30 Days</span></div>
+    <div class="ed-kpi"><b data-draw="k-news" data-source="news">—</b><span>Agency Items in the Last 2 Weeks</span></div>
+  </section>
+
+  <footer class="ed-foot" id="sources">
+    <h3>Agencies Covered and Pages Read</h3>
+    <p><b>Cities.</b> Dallas, Fort Worth, Arlington, Plano, Irving, Garland, Frisco, McKinney, Grand Prairie, Denton, Mesquite, Carrollton, Lewisville, Richardson, Allen, Flower Mound, Mansfield, North Richland Hills, and newer large cities such as Little Elm, Wylie, Rowlett, Euless, Celina and Prosper.</p>
+    <p><b>Counties.</b> Dallas, Tarrant, Collin, Denton, Rockwall, Ellis, Johnson, Parker and Kaufman commissioners courts.</p>
+    <p><b>Transportation and transit.</b> TxDOT (Texas Transportation Commission, North and East Texas district lettings, and the projected consultant contracts list on the <a href="https://www.txdot.gov/business/peps.html" target="_blank" rel="noopener">PEPS page</a>), NTTA board, committees and project forecast, DART, Trinity Metro, DCTA, and the NCTCOG Regional Transportation Council.</p>
+    <p><b>Water and aviation.</b> Trinity River Authority, NTMWD, TRWD, Upper Trinity Regional Water District, Dallas Water Utilities, TWDB, DFW Airport, Dallas Love Field, and Fort Worth Alliance and Meacham airports.</p>
+    <p>Sources are each agency's own agenda portal, agenda packets, capital plans and bid portals (Texas ESBD, CivCastUSA, Bonfire, DemandStar), plus news reports, which are marked as such. Every item links to the page it came from. Dates and values come from those sources and can change; check the source before relying on one.</p>
+  </footer>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', function(){
+
+(function(){
+  var fmt = d3.utcFormat('%b %-d');
+  var parse = d3.utcParse('%Y-%m-%d');
+  var today = d3.utcDay.floor(new Date(Date.now() - 6*3600*1000));
+  function rows(id){ var r = dash.data(id); return r.status === 'ok' ? r.data : null; }
+  function st(id){ return dash.data(id).status; }
+  function mk(tag, cls, text, src, field, i){
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    e.textContent = text;
+    if (src){ e.setAttribute('data-source', src); e.setAttribute('data-field', field); e.setAttribute('data-row', String(i)); }
+    return e;
+  }
+  function link(d, S, i, cls){
+    var p = document.createElement('div'); p.className = cls || 'ed-src';
+    p.append(document.createTextNode('Source: '));
+    var e;
+    if (d.url){ e = document.createElement('a'); e.href = d.url; e.target = '_blank'; e.rel = 'noopener'; }
+    else if (S === 'watches' && d.id === 'agency'){ e = document.createElement('a'); e.href = '#sources'; }
+    else { e = document.createElement('span'); }
+    e.textContent = d.src; e.setAttribute('data-source', S); e.setAttribute('data-field', 'src'); e.setAttribute('data-row', String(i));
+    p.append(e); return p;
+  }
+  function failed(el, id){
+    var s = st(id);
+    if (s === 'loading') return true;
+    el.classList.remove('dash-skeleton');
+    if (s !== 'ok'){ el.replaceChildren(mk('p','ed-err', s === 'error' ? 'This section could not load.' : '—')); return true; }
+    return false;
+  }
+  function pmTag(d,S,i){ var e = mk('span','ed-pmt','PM',S,'pm',i); e.title = 'Program or project management'; return e; }
+  var PAL = ['#2f6fdb','#0f9d8a','#c2410c','#7c3aed','#b45309','#0e7490','#be185d','#4d7c0f','#9333ea','#dc2626'];
+  var AG = {};
+  function agColor(name){ name = String(name || ''); if (AG[name]) return AG[name]; var h = 0; for (var k = 0; k < name.length; k++) h = (h * 31 + name.charCodeAt(k)) >>> 0; return (AG[name] = PAL[h % PAL.length]); }
+  function stClass(t){ t = String(t || '').toLowerCase();
+    if (/approv|award|adopt|passed/.test(t)) return 's-ok';
+    if (/news/.test(t)) return 's-news';
+    if (/projected|list/.test(t)) return 's-list';
+    if (/held|announc/.test(t)) return 's-held';
+    if (/agenda|scheduled/.test(t)) return /unconfirmed|not posted/.test(t) ? 's-open' : 's-agenda';
+    return 's-open'; }
+  function changesOf(d){ var c = d.changes; if (Array.isArray(c)) return c.map(String).filter(function(x){ return x.trim(); }); if (typeof c === 'string') return c.split(/\r?\n/).filter(function(x){ return x.trim(); }); return []; }
+  function maxChecked(r, f){ return fmt(d3.max(r, function(d){ return parse(d[f]); })); }
+
+  dash.draw('lede', function(el){
+    var r = rows('imminent');
+    if (!r){ el.textContent = '—'; return; }
+    var up = r.filter(function(d){ return d.kind === 'Due' && parse(d.sort) >= today; }).sort(function(a,b){ return d3.ascending(a.sort,b.sort); });
+    el.textContent = up.length ? ('Next deadline: ' + up[0].title + ' (' + up[0].agency + '), ' + up[0].when + '.') : 'No open deadlines on the list right now.';
+  });
+  dash.draw('hdr-asof', function(el){ var r = rows('imminent'); el.textContent = r ? maxChecked(r, 'checked') + ', ' + new Date().getUTCFullYear() : '—'; });
+  dash.draw('hdr-news', function(el){ var r = rows('news'); el.textContent = r ? maxChecked(r, 'date') : '—'; });
+  dash.draw('k-open', function(el){ var r = rows('imminent'); el.textContent = r ? r.filter(function(d){ return d.status.indexOf('Open solicitation') === 0; }).length : '—'; });
+  dash.draw('k-30', function(el){ var r = rows('imminent'); var lim = d3.utcDay.offset(today, 30); el.textContent = r ? r.filter(function(d){ var t = parse(d.sort); return t >= today && t <= lim && d.when.indexOf('Early') !== 0; }).length : '—'; });
+  dash.draw('k-news', function(el){ var r = rows('news'); var lim = d3.utcDay.offset(today, -14); el.textContent = r ? r.filter(function(d){ return parse(d.date) >= lim; }).length : '—'; });
+  dash.draw('k-watch', function(el){ var r = rows('watches'); el.textContent = r ? r.length : '—'; });
+  dash.draw('asof-imm', function(el){ var r = rows('imminent'); el.textContent = r ? maxChecked(r, 'checked') : '—'; });
+  dash.draw('asof-news', function(el){ var r = rows('news'); el.textContent = r ? maxChecked(r, 'date') : '—'; });
+
+  dash.draw('imminent', function(el){
+    if (failed(el, 'imminent')) return;
+    var r = dash.data('imminent').data.map(function(d,i){ return {d:d,i:i}; }).sort(function(a,b){ return d3.ascending(a.d.sort,b.d.sort); });
+    el.replaceChildren.apply(el, r.map(function(o){
+      var d = o.d, i = o.i, S = 'imminent';
+      var card = document.createElement('article'); card.className = 'ed-item'; card.id = 'imm-' + d.id; card.style.setProperty('--ag', agColor(d.agency));
+      var left = document.createElement('div');
+      left.append(mk('div','ed-when',d.when,S,'when',i));
+      var tag = mk('span','ed-tag ' + d.kind.toLowerCase(),d.kind,S,'kind',i); left.append(tag);
+      if (d.pm) left.append(pmTag(d,S,i));
+      var right = document.createElement('div');
+      right.append(mk('div','ed-ag',d.agency,S,'agency',i), mk('div','ed-ttl',d.title,S,'title',i), mk('div','ed-st',d.status,S,'status',i), mk('div','ed-nt',d.note,S,'note',i), link(d,S,i));
+      card.append(left, right); return card;
+    }));
+    if (r.length > 5){
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'ed-more';
+      b.setAttribute('aria-expanded', 'false');
+      b.append(mk('span','ed-m1','More (' + (r.length - 5) + ')'), mk('span','ed-m2','Show Fewer'));
+      b.addEventListener('click', function(){ var open = el.classList.toggle('ed-open'); b.setAttribute('aria-expanded', open ? 'true' : 'false'); });
+      el.append(b);
+    }
+  });
+
+  dash.draw('news', function(el){
+    if (failed(el, 'news')) return;
+    var r = dash.data('news').data.map(function(d,i){ return {d:d,i:i}; }).sort(function(a,b){ return d3.descending(a.d.date,b.d.date); });
+    el.replaceChildren.apply(el, r.map(function(o){
+      var d = o.d, i = o.i, S = 'news';
+      var a = document.createElement('article'); a.className = 'ed-story'; a.id = 'news-' + d.id;
+      var line = document.createElement('div'); line.className = 'ed-dl';
+      a.style.setProperty('--ag', agColor(d.agency));
+      line.append(mk('span','',fmt(parse(d.date)),S,'date',i), document.createTextNode('·'), mk('span','ed-dag',d.agency,S,'agency',i), mk('span','ed-chip ' + stClass(d.state),d.state,S,'state',i));
+      if (d.pm) line.append(pmTag(d,S,i));
+      a.append(line, mk('div','ed-hl',d.headline,S,'headline',i), mk('div','ed-why',d.why,S,'why',i));
+      var ch = changesOf(d);
+      if (ch.length){
+        var det = document.createElement('details'); det.className = 'ed-chg';
+        var sm = document.createElement('summary'); sm.textContent = (d.changes_label || 'Changes') + ' (' + ch.length + ')';
+        var ul = document.createElement('ul');
+        ul.setAttribute('data-source', S); ul.setAttribute('data-field', 'changes'); ul.setAttribute('data-row', String(i));
+        ch.forEach(function(c){ var li = document.createElement('li'); li.textContent = c; ul.append(li); });
+        det.append(sm, ul);
+        if (ch.length <= 8) det.open = true;
+        a.append(det);
+      }
+      a.append(link(d,S,i));
+      return a;
+    }));
+  });
+
+  dash.draw('pipelines', function(el){
+    if (failed(el, 'pipeline')) return;
+    var S = 'pipeline', all = dash.data(S).data, groups = d3.groups(all.map(function(d,i){ return {d:d,i:i}; }), function(x){ return x.d.agency; }).sort(function(a,b){ return String(a[0]).localeCompare(String(b[0]), 'en', {sensitivity:'base'}); });
+    el.replaceChildren.apply(el, groups.map(function(g){
+      var c = document.createElement('article'); c.className = 'ed-pipe'; c.style.setProperty('--ag', agColor(g[0]));
+      var f = g[1][0];
+      var head = document.createElement('div'); head.className = 'ed-ph';
+      var badge = mk('div','ed-badge',f.d.abbr,S,'abbr',f.i); badge.setAttribute('aria-hidden','true');
+      var hb = document.createElement('div');
+      var meta = document.createElement('div'); meta.className = 'ed-sm';
+      meta.append(mk('span','',f.d.list,S,'list',f.i), document.createTextNode(', '), mk('span','',f.d.listdate,S,'listdate',f.i));
+      hb.append(mk('div','ed-tn',g[0],S,'agency',f.i), meta);
+      head.append(badge, hb);
+      c.append(head);
+      var ul = document.createElement('ul');
+      var keep = g[1].filter(function(x){ return String(x.d.scope || '').toLowerCase() !== 'other'; });
+      if (!keep.length) ul.append(mk('li','ed-none','No CM/CEI/OVTI items now'));
+      keep.forEach(function(x){
+        var d = x.d, i = x.i, li = document.createElement('li');
+        var t = d.url ? document.createElement('a') : document.createElement('span');
+        t.className = 'ed-pi'; t.textContent = d.item; t.setAttribute('data-source', S); t.setAttribute('data-field', 'item'); t.setAttribute('data-row', String(i));
+        if (d.url){ t.href = d.url; t.target = '_blank'; t.rel = 'noopener'; t.title = 'Source: ' + (d.srcname || d.list); }
+        var m = document.createElement('div'); m.className = 'ed-pm';
+        m.append(mk('span','',d.est,S,'est',i), document.createTextNode(' · '), mk('span','',d.when,S,'when',i));
+        if (d.pm) m.append(pmTag(d,S,i));
+        if (d.basis){ var b = mk('span','ed-bas',d.basis,S,'basis',i); b.title = 'Source: ' + (d.srcname || d.list); m.append(b); }
+        li.append(t, m);
+        if (d.note) li.append(mk('div','ed-nt',d.note,S,'note',i));
+        ul.append(li);
+      });
+      c.append(ul, link(f.d, S, f.i));
+      return c;
+    }));
+  });
+
+  dash.draw('watches', function(el){
+    if (failed(el, 'watches')) return;
+    el.replaceChildren.apply(el, dash.data('watches').data.map(function(d,i){
+      var S = 'watches';
+      var t = document.createElement('article'); t.className = 'ed-tile'; t.id = 'watch-' + d.id;
+      var h = document.createElement('div');
+      var dot = document.createElement('span'); dot.className = 'ed-dot ' + d.health; h.append(dot, mk('span','ed-tn',d.name,S,'name',i));
+      var nx = document.createElement('div'); nx.className = 'ed-sm';
+      nx.append(mk('span','',d.schedule,S,'schedule',i), document.createTextNode(' · next run '), mk('span','',fmt(parse(d.next)),S,'next',i));
+      t.append(h, nx, mk('div','ed-sm',d.tracks,S,'tracks',i), mk('div','ed-last',d.last,S,'last',i));
+      if (d.list_url){
+        var lb = document.createElement('div'); lb.className = 'ed-lst';
+        var la = document.createElement('a'); la.href = d.list_url; la.target = '_blank'; la.rel = 'noopener';
+        la.textContent = d.list_label; la.setAttribute('data-source', S); la.setAttribute('data-field', 'list_label'); la.setAttribute('data-row', String(i));
+        var l1 = document.createElement('div'); l1.append(document.createTextNode('List: '), la);
+        var l2 = document.createElement('div'); l2.append(document.createTextNode('TxDOT last updated: '), mk('span','',d.list_updated,S,'list_updated',i));
+        var l3 = document.createElement('div'); l3.append(document.createTextNode('Last checked: '), mk('span','',fmt(parse(d.list_checked)) + ', ' + d.list_checked.slice(0,4),S,'list_checked',i));
+        lb.append(l1, l2, l3); t.append(lb);
+      }
+      t.append(link(d,S,i));
+      return t;
+    }));
+  });
+})();
+
+});
+</script>
+</body>
+</html>
