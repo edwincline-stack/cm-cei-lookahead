@@ -1,0 +1,59 @@
+name: TxDOT projected contracts list
+
+on:
+  schedule:
+    - cron: "15 13 * * 1,3,5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Download and convert the list
+        run: |
+          pip install --quiet openpyxl
+          mkdir -p data/txdot
+          python - <<'PY'
+          import csv, io, re, urllib.request
+          import openpyxl
+
+          page = "https://www.txdot.gov/business/peps.html"
+          ua = {"User-Agent": "Mozilla/5.0"}
+          html = urllib.request.urlopen(urllib.request.Request(page, headers=ua)).read().decode("utf-8", "ignore")
+          links = re.findall(r'href="([^"]*projected-contracts-list[^"]*\.xlsx)"', html)
+          url = links[0] if links else "/content/dam/docs/division/ppd/projected-contracts/projected-contracts-list-2027.xlsx"
+          if url.startswith("/"):
+              url = "https://www.txdot.gov" + url
+          data = urllib.request.urlopen(urllib.request.Request(url, headers=ua)).read()
+
+          wb = openpyxl.load_workbook(io.BytesIO(data), data_only=True)
+          with open("data/txdot/projected-contracts.csv", "w", newline="", encoding="utf-8") as f:
+              w = csv.writer(f)
+              w.writerow(["source", url])
+              for ws in wb.worksheets:
+                  for row in ws.iter_rows(values_only=True):
+                      cells = ["" if c is None else re.sub(r"\s+", " ", str(c)).strip() for c in row]
+                      if any(cells):
+                          w.writerow(cells)
+          PY
+
+      - name: Commit if changed
+        run: |
+          git config user.name "txdot-list-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/txdot/projected-contracts.csv
+          if git diff --cached --quiet; then
+            echo "No change in the list."
+          else
+            git commit -m "TxDOT projected contracts list changed"
+            git push
+          fi
