@@ -150,7 +150,7 @@ a.ed-pi:hover{text-decoration:underline}
 <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
 <script>
 (function(){
-  var FILES = {imminent:'imminent.json', news:'news.json', pipeline:'pipeline.json'};
+  var FILES = {imminent:'imminent.json', news:'news.json', pipeline:'pipeline.json', updated:'updated.json'};
   var store = {}, draws = [];
   Object.keys(FILES).forEach(function(k){ store[k] = {status:'loading', data:null}; });
   window.dash = {
@@ -175,7 +175,7 @@ a.ed-pi:hover{text-decoration:underline}
     <h1>North Texas Agency Watch: CM/CEI</h1>
     <p class="ed-lede" data-draw="lede">—</p>
     <div class="ed-hmeta">
-      <span class="ed-hchip"><i></i>Last Checked <span data-draw="hdr-asof" data-source="imminent">—</span></span>
+      <span class="ed-hchip"><i></i>Last Update <span data-draw="hdr-asof" data-source="imminent">—</span></span>
       <span class="ed-hchip">Newest Agency Item <span data-draw="hdr-news" data-source="news">—</span></span>
     </div>
   </header>
@@ -273,7 +273,7 @@ document.addEventListener('DOMContentLoaded', function(){
     var up = r.filter(function(d){ return d.kind === 'Due' && parse(d.sort) >= today; }).sort(function(a,b){ return d3.ascending(a.sort,b.sort); });
     el.textContent = up.length ? ('Next deadline: ' + up[0].title + ' (' + up[0].agency + '), ' + up[0].when + '.') : 'No open deadlines on the list right now.';
   });
-  dash.draw('hdr-asof', function(el){ var r = rows('imminent'); el.textContent = r ? maxChecked(r, 'checked') + ', ' + new Date().getUTCFullYear() : '—'; });
+  dash.draw('hdr-asof', function(el){ var r = rows('imminent'), u = rows('updated'); var ds = []; if (r) r.forEach(function(x){ var p = parse(x.checked); if (p) ds.push(p); }); if (u && u.updated){ var q = parse(u.updated); if (q) ds.push(q); } var m = d3.max(ds); el.textContent = m ? fmt(m) + ', ' + m.getUTCFullYear() : '—'; });
   dash.draw('hdr-news', function(el){ var r = rows('news'); el.textContent = r ? maxChecked(r, 'date') : '—'; });
   dash.draw('k-open', function(el){ var r = rows('imminent'); el.textContent = r ? r.filter(function(d){ return d.status.indexOf('Open solicitation') === 0; }).length : '—'; });
   dash.draw('k-30', function(el){ var r = rows('imminent'); var lim = d3.utcDay.offset(today, 30); el.textContent = r ? r.filter(function(d){ var t = parse(d.sort); return t >= today && t <= lim && d.when.indexOf('Early') !== 0; }).length : '—'; });
