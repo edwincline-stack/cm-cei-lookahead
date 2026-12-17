@@ -1,5 +1,49 @@
 [
  {
+  "id": "city-of-dallas-convention-center-ae-20261209",
+  "date": "2026-12-09",
+  "agency": "City of Dallas",
+  "headline": "Council takes up a $17.9M design amendment for the Kay Bailey Hutchison Convention Center rebuild",
+  "why": "Perkins & Will's design contract would reach about $162.5M, a sign the build phase is getting closer; a project this size brings owner's rep, program management and inspection needs.",
+  "state": "On Dec 9 agenda",
+  "url": "https://dallascityhall.com/government/citysecretary/DCH%20Documents/resources/Agenda-Stamped-12092026.pdf",
+  "src": "Dallas council agenda, item 74",
+  "pm": true
+ },
+ {
+  "id": "city-of-dallas-water-pavement-repairs-20261209",
+  "date": "2026-12-09",
+  "agency": "City of Dallas",
+  "headline": "Council takes up a $27.0M pavement repair contract for water and wastewater work",
+  "why": "Estrada Concrete would repair streets after utility work citywide; a multi-year program like this usually needs inspection and materials testing.",
+  "state": "On Dec 9 agenda",
+  "url": "https://dallascityhall.com/government/citysecretary/DCH%20Documents/resources/Agenda-Stamped-12092026.pdf",
+  "src": "Dallas council agenda, item 41",
+  "pm": false
+ },
+ {
+  "id": "nctcog-rtc-freeway-digital-twin-20261210",
+  "date": "2026-12-10",
+  "agency": "NCTCOG RTC",
+  "headline": "Regional council backs a $30.6M federal grant bid for a DFW priority freeway digital twin",
+  "why": "Ties into model-based delivery; if funded, freeway owners will want CM and CEI teams who can work from digital models. Applications were due to USDOT Dec 17.",
+  "state": "On consent agenda",
+  "url": "https://www.dallascounty.org/Assets/uploads/docs/county-clerk/official-legal-notices/12-10-2026%20Regional%20Transportation%20Council%20Meeting.pdf",
+  "src": "RTC agenda, item 3.2",
+  "pm": false
+ },
+ {
+  "id": "dart-utd-intermodal-hub-20261208",
+  "date": "2026-12-08",
+  "agency": "DART",
+  "headline": "DART board amends its agreement with UT Dallas on the campus intermodal transit hub",
+  "why": "An active transit facility project shared by two public owners, a likely place for owner's rep or construction oversight help.",
+  "state": "On Dec 8 agenda",
+  "url": "https://www.dallascounty.org/Assets/uploads/docs/county-clerk/official-legal-notices/12-08-2026%20DART%20Board%20of%20Directors%20Meeting.pdf",
+  "src": "DART board agenda, item 14",
+  "pm": false
+ },
+ {
   "id": "n15",
   "date": "2026-12-04",
   "agency": "TxDOT",
