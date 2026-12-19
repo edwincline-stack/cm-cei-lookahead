@@ -1,5 +1,60 @@
 [
  {
+  "id": "trwd-ipl-owners-advisor-20261215",
+  "date": "2026-12-15",
+  "agency": "Tarrant Regional Water District",
+  "headline": "TRWD board takes up a new owner's advisor contract for pipeline Sections 9 and JP 6 & 7, plus more program-wide work for AECOM",
+  "why": "Plus Six Engineering would serve as owner's advisor and AECOM's Phase 4 program services grow, showing TRWD buying owner-side oversight on the Integrated Pipeline; the sections behind it will need CM and inspection.",
+  "state": "On Dec 15 agenda",
+  "url": "https://www.trwd.com/wp-content/uploads/2026/12/TRWD-December-2026-Board-Agenda-Packet-WEBSITE.pdf",
+  "src": "TRWD board packet, items 5 and 6",
+  "pm": true
+ },
+ {
+  "id": "ut-southwestern-public-health-building-20261119",
+  "date": "2026-11-19",
+  "agency": "UT Southwestern (UT System Regents)",
+  "headline": "Regents add a $275M School of Public Health and Health Professions building at UT Southwestern to the capital plan",
+  "why": "Delivered by CMAR, with design approval set for May 2027 and construction from July 2027 to late 2029; CMAR selection and owner's rep or inspection support come next.",
+  "state": "Added to CIP",
+  "url": "https://www.utsystem.edu/sites/default/files/offices/board-of-regents/board-meetings/agenda-book-facilities-planning/11-2026FPCCpp145-185.pdf",
+  "src": "UT System regents facilities agenda book",
+  "pm": false
+ },
+ {
+  "id": "city-of-fort-worth-cip-lookahead-20261207",
+  "date": "2026-12-07",
+  "agency": "City of Fort Worth",
+  "headline": "Fort Worth's ad schedule lists a $40M-$45M Holly to Eastside II pump station (bids Jan 7) and three more $25M-$40M water jobs by March",
+  "why": "A run of large water contracts through early 2027 means steady construction inspection and materials testing work.",
+  "state": "Advertising",
+  "url": "https://www.fortworthtexas.gov/files/assets/public/v/1/finance/documents/cip-advertisement/12072026-cip-advertisement-1-year-lookahead.pdf",
+  "src": "Fort Worth CIP 1-year ad look-ahead",
+  "pm": false
+ },
+ {
+  "id": "denton-county-road-interlocals-20261215",
+  "date": "2026-12-15",
+  "agency": "Denton County",
+  "headline": "Commissioners take up nine road interlocals worth about $29.8M, led by $12.8M more for Cross Roads' East-West Collector Road",
+  "why": "Also Memorial Drive in The Colony (+$5.75M) and three Carrollton roads; city-led construction in 2027-2028 that will need CEI and testing.",
+  "state": "On Dec 15 agenda",
+  "url": "https://apps.dentoncounty.gov/PublicNoticesDoc/20261215/Agenda.pdf",
+  "src": "Denton County court agenda, items 14.A-14.I",
+  "pm": false
+ },
+ {
+  "id": "databank-red-oak-dfw16-20261214",
+  "date": "2026-12-14",
+  "agency": "DataBank (private)",
+  "headline": "DataBank files a $425M, 443,679 sq ft DFW16 data center in Red Oak, news report says",
+  "why": "Construction is planned from Aug 2028 to Sep 2030; a private owner of this size may want owner's rep, inspection or testing help.",
+  "state": "News report",
+  "url": "https://theamericandeveloper.com/news/databank-red-oak-dfw16-425m-data-center-ellis-county/",
+  "src": "The American Developer",
+  "pm": false
+ },
+ {
   "id": "city-of-dallas-convention-center-ae-20261209",
   "date": "2026-12-09",
   "agency": "City of Dallas",
