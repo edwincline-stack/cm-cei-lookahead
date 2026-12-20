@@ -1,0 +1,39 @@
+name: TxDOT STIP weekly copy
+
+on:
+  schedule:
+    - cron: "40 13 * * 1"
+  workflow_dispatch:
+  push:
+    branches: [claude/project-thread-t8z2pm]
+    paths: [".github/workflows/txdot-stip.yml", "scripts/txdot_stip.py"]
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Download the STIP highway project list
+        run: |
+          cp data/txdot/stip.csv /tmp/stip-old.csv 2>/dev/null || true
+          python scripts/txdot_stip.py
+
+      - name: Commit if changed
+        run: |
+          git config user.name "txdot-list-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/txdot/stip.csv data/txdot/stip-meta.json
+          if git diff --cached --quiet; then
+            echo "No change in the STIP."
+          else
+            git commit -m "TxDOT STIP list changed"
+            git push
+          fi
