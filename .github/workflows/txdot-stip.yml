@@ -4,9 +4,6 @@ on:
   schedule:
     - cron: "40 13 * * 1"
   workflow_dispatch:
-  push:
-    branches: [claude/project-thread-t8z2pm]
-    paths: [".github/workflows/txdot-stip.yml", "scripts/txdot_stip.py", "scripts/txdot_changes.py"]
 
 permissions:
   contents: write
