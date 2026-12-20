@@ -197,6 +197,16 @@ def main():
             "list_date": ndate, "previous_date": odate if odate is not None else None,
             "baseline": odate is None, "compared_on": checked, "checked": checked,
             "entries": count, "summary": summary, "groups": group(changes)})
+    # What is on the list now for Texas statewide items (divisions and statewide programs).
+    sw = [dict(x) for x in new.values() if x["region"] == "texas-statewide"]
+    if lid == "projected-contracts":
+        sw.sort(key=lambda x: (0 if x["oversight"] else 1, x["wave_n"], x["title"]))
+    else:
+        sw.sort(key=lambda x: -x["cost_n"])
+    for x in sw:
+        x.pop("cost_n", None); x.pop("wave_n", None)
+    data["lists"][lid]["statewide_now"] = sw[:12]
+    data["lists"][lid]["statewide_count"] = len(sw)
     if lid == "stip-revision":
         # What the current revision holds: the largest projects in each region.
         hl = sorted(new.values(), key=lambda x: -x["cost_n"])
