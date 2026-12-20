@@ -21,6 +21,16 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Diagnose Tableau access (temporary)
+        continue-on-error: true
+        run: |
+          getent ahosts tableau.txdot.gov || true
+          curl -4 -sS -m 30 -o /dev/null -w "ipv4 %{http_code} %{remote_ip}\n" "https://tableau.txdot.gov/" || true
+          curl -6 -sS -m 30 -o /dev/null -w "ipv6 %{http_code} %{remote_ip}\n" "https://tableau.txdot.gov/" || true
+          curl -sS -m 30 -o /dev/null -w "http %{http_code}\n" "http://tableau.txdot.gov/" || true
+          curl -sS -m 30 -o /dev/null -w "www %{http_code}\n" "https://www.txdot.gov/" || true
+          curl -sS -m 30 -o /dev/null -w "box %{http_code}\n" "https://txdot.app.box.com/s/uq4x9yw8er9huj0hk8ln3sb5gvdmwhmi" || true
+
       - name: Download the STIP highway project list
         run: |
           cp data/txdot/stip.csv /tmp/stip-old.csv 2>/dev/null || true
