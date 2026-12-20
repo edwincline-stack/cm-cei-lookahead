@@ -1,0 +1,71 @@
+[
+ {
+  "id": "la1",
+  "date": "2026-12-18",
+  "agency": "Louisiana DOTD",
+  "headline": "A statewide IDIQ for precast prestressed concrete fabrication inspection appears on DOTD's projected consultant ads, with the ad expected 1st quarter 2027",
+  "why": "Plant inspection is a testing and inspection contract that CEI and materials firms can pursue.",
+  "state": "Projected list",
+  "url": "https://dotd.louisiana.gov/about/office-of-project-delivery/engineering/contract-services/consultant-contracts/projected-advertisements/",
+  "src": "DOTD projected advertisements page",
+  "pm": false,
+  "db": false
+ },
+ {
+  "id": "la2",
+  "date": "2026-12-18",
+  "agency": "Louisiana DOTD",
+  "headline": "DOTD's projected ads list 14 CE&I contracts, several in the New Orleans area, plus two project management support contracts",
+  "why": "These are the consultant CE&I and PM ads expected from late 2026 through 2027; each is on the pipeline card below.",
+  "state": "Projected list",
+  "url": "https://dotd.louisiana.gov/about/office-of-project-delivery/engineering/contract-services/consultant-contracts/projected-advertisements/",
+  "src": "DOTD projected advertisements page",
+  "pm": true,
+  "db": false,
+  "changes_label": "Soonest CE&I and PM ads",
+  "changes": [
+   "Statewide LPA project management support (4th Q 2026)",
+   "Off-system bridge project administration and technical review (4th Q 2026)",
+   "Andrew Higgins Dr, Magazine to Convention, New Orleans (4th Q 2026)",
+   "Jean Lafitte Pkwy, LA 39 to Hermitage Dr (4th Q 2026)",
+   "40 Arpent Trail bike and pedestrian bridge (4th Q 2026)",
+   "L&A Road improvements (4th Q 2026)"
+  ]
+ },
+ {
+  "id": "la3",
+  "date": "2026-11-18",
+  "agency": "Louisiana DOTD",
+  "headline": "LA 3241, I-12/LA 434 interchange to LA 36 in St. Tammany Parish, goes to Denley Brown Contractors at $71.1M",
+  "why": "A new highway segment under construction means DOTD CE&I and testing work.",
+  "state": "Awarded",
+  "url": "https://wwwapps.dotd.la.gov/Engineering/lettings/bids822p.aspx",
+  "src": "DOTD letting results, Nov 18 letting",
+  "pm": false,
+  "db": false
+ },
+ {
+  "id": "la4",
+  "date": "2026-12-16",
+  "agency": "Facility Planning and Control (Southern University)",
+  "headline": "The state awards a contract of nearly $34M to Ratcliff Construction for Southern University's new College of Business building",
+  "why": "A state building project in Baton Rouge that may need inspection, testing or owner's rep support during construction.",
+  "state": "Awarded",
+  "url": "https://www.businessreport.com/state-awards-34m-construction-contract-for-southerns-new-college-of-business-building/",
+  "src": "Baton Rouge Business Report",
+  "pm": false,
+  "db": false
+ },
+ {
+  "id": "la5",
+  "date": "2026-12-16",
+  "agency": "Entergy Louisiana / Meta (private)",
+  "headline": "Public Service Commission votes 4-1 to approve seven more gas turbines, four in Richland Parish and three in Pointe Coupee, plus power lines for Meta's Hyperion data center",
+  "why": "More than $13B in plants and about $3B in lines means years of private construction needing owner's rep, inspection and testing.",
+  "state": "News report",
+  "url": "https://lailluminator.com/2026/12/16/entergy-meta-2/",
+  "src": "Louisiana Illuminator",
+  "pm": false,
+  "db": false
+ }
+]

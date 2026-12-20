@@ -1,0 +1,47 @@
+[
+ {
+  "id": "txd-nhhip3a-cei",
+  "sort": "2026-12-31",
+  "when": "Dec 2026 (forecast)",
+  "agency": "TxDOT Houston District",
+  "title": "CEI services: IH 69 from SH 288 to Spur 527 (NHHIP Segment 3A)",
+  "kind": "Expected",
+  "status": "Forecast, posting expected Dec 2026",
+  "note": "Federal with interview, DBE goal; value to be determined.",
+  "checked": "2026-12-17",
+  "url": "https://www.cleat.ai/government/contracts/cei-services-for-the-houston-district-ih-69-from-sh-288-to-spur-527-nhhip-seg-3a-csj-0027-13-201-wnoy",
+  "src": "Cleat.ai forecast of TxDOT FY2027 list",
+  "pm": false,
+  "db": false
+ },
+ {
+  "id": "txd-i45-sh99-cei",
+  "sort": "2027-03-01",
+  "when": "Mar 2027 (forecast)",
+  "agency": "TxDOT Houston District",
+  "title": "CEI services: I-45/SH 99 B-1 interchange",
+  "kind": "Expected",
+  "status": "Forecast, wave 3 of FY2027 list",
+  "note": "Federal with interview, DBE goal; value to be determined.",
+  "checked": "2026-12-17",
+  "url": "https://www.cleat.ai/government/contracts/cei-services-for-the-houston-district-i-45-sh-99-b-1-interchange-k1im",
+  "src": "Cleat.ai forecast of TxDOT FY2027 list",
+  "pm": false,
+  "db": false
+ },
+ {
+  "id": "txd-nhhip3c3-cei",
+  "sort": "2027-03-01",
+  "when": "Mar 1, 2027 (forecast)",
+  "agency": "TxDOT Houston District",
+  "title": "CEI services: NHHIP Segment 3C-3, IH 10 from west of White Oak Bayou to McKee St",
+  "kind": "Expected",
+  "status": "Forecast, posting expected Mar 2027",
+  "note": "Federal with interview, DBE goal; value to be determined.",
+  "checked": "2026-12-17",
+  "url": "https://www.cleat.ai/government/contracts/cei-services-for-nhhip-seg-3c-3-ih-10-from-west-of-white-oak-bayou-to-mckee-street-s128",
+  "src": "Cleat.ai forecast of TxDOT FY2027 list",
+  "pm": false,
+  "db": false
+ }
+]

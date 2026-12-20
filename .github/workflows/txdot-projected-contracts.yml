@@ -56,7 +56,9 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           msg="TxDOT projected contracts list checked"
           git diff --quiet -- data/txdot/projected-contracts.csv || msg="TxDOT projected contracts list changed"
-          git add data/txdot/projected-contracts.csv data/txdot/txdot-changes.json
+          # keep the landing page's copy current (edwincline.com/agency-watch)
+          cp data/txdot/txdot-changes.json agency-watch/txdot-changes.json
+          git add data/txdot/projected-contracts.csv data/txdot/txdot-changes.json agency-watch/txdot-changes.json
           if git diff --cached --quiet; then
             echo "Nothing to commit."
           else

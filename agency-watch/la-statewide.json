@@ -1,0 +1,37 @@
+{
+ "about": "Louisiana DOTD statewide consultant contracts from DOTD's projected advertisements list, from the Louisiana agency watch.",
+ "source": "DOTD projected advertisements page",
+ "url": "https://dotd.louisiana.gov/about/office-of-project-delivery/engineering/contract-services/consultant-contracts/projected-advertisements/",
+ "list_date": "updated Dec 18, 2026",
+ "stip_note": "Louisiana's STIP is published only as PDF files, so changes to it aren't tracked yet.",
+ "items": [
+  {
+   "item": "Statewide LPA project management support contract",
+   "when": "4th Q 2026 ad",
+   "scope": "PM",
+   "pm": true,
+   "note": "Program support for DOTD's local public agency projects."
+  },
+  {
+   "item": "Off-system bridge project administration and technical review",
+   "when": "4th Q 2026 ad",
+   "scope": "PM",
+   "pm": true,
+   "note": "Project administration role; listed as a possible PM fit."
+  },
+  {
+   "item": "IDIQ for precast prestressed concrete fabrication inspection, statewide",
+   "when": "1st Q 2027 ad",
+   "scope": "CEI",
+   "pm": false,
+   "note": "Plant inspection; new on the list in the Dec 18 update."
+  },
+  {
+   "item": "IDIQ for weigh station assessment, rehab and plan development, statewide, CE&I",
+   "when": "4th Q 2026 ad",
+   "scope": "CEI",
+   "pm": false,
+   "note": "CE&I is one of several services in the scope."
+  }
+ ]
+}
