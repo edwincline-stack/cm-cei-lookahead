@@ -4,129 +4,54 @@
   "projected-contracts": {
    "name": "TxDOT Projected Contracts List",
    "page": "https://www.txdot.gov/business/peps.html",
-   "list_date": "2026-12-17",
-   "previous_date": "2026-12-04",
+   "list_date": "2026-12-18",
+   "previous_date": "2026-12-17",
    "baseline": false,
-   "compared_on": "2026-12-19",
-   "checked": "2026-12-19",
-   "entries": 21,
+   "compared_on": "2026-12-20",
+   "checked": "2026-12-20",
+   "entries": 20,
    "summary": {
-    "added": 1,
-    "dropped": 6
+    "changed": 1,
+    "dropped": 1
    },
    "groups": [
     {
-     "region": "north-texas",
-     "region_name": "North Texas (DFW)",
+     "region": "west-texas",
+     "region_name": "West Texas and Panhandle",
      "items": [
       {
-       "region": "north-texas",
-       "district": "Dallas",
-       "discipline": "SE",
-       "discipline_full": "Schematic and Environmental (SE)",
-       "title": "Schematic/ Environmental Services for State Loop (SL) 9, Segment C, from IH 45 to IH 20 in the Dallas District",
-       "location": "Dallas District",
-       "wave": "Wave 3 March 2027",
-       "type": "SD",
-       "contracts": "1",
-       "max_value": "",
+       "region": "west-texas",
+       "district": "El Paso",
+       "discipline": "TRF-E&S",
+       "discipline_full": "Traffic Engineering and Traffic Studies (TRF-E&S)",
+       "title": "Traffic Engineering and ITS Services",
+       "location": "El Paso and Odessa Districts",
+       "wave": "Wave 2 December 2026",
+       "type": "ID",
+       "contracts": "5",
+       "max_value": "$3,000,000",
        "oversight": false,
-       "change": "added"
+       "change": "changed",
+       "was": "3 contract(s), $3,000,000"
       }
      ]
     },
     {
-     "region": "houston",
-     "region_name": "Houston",
+     "region": "east-texas",
+     "region_name": "East Texas",
      "items": [
       {
-       "region": "houston",
-       "district": "Houston",
+       "region": "east-texas",
+       "district": "Atlanta",
        "discipline": "CEI",
        "discipline_full": "Construction Engineering Inspection (CEI)",
-       "title": "CEI Services for NHHIP Seg. 3C-3, IH-10 from West of White Oak Bayou to McKee Street",
-       "location": "Houston District",
+       "title": "CEI services for SL 390 (IH 369 new location) in Harrison County",
+       "location": "Atlanta District, Harrison County",
        "wave": "Wave 2 December 2026",
        "type": "SD",
        "contracts": "1",
        "max_value": "",
        "oversight": true,
-       "change": "dropped"
-      },
-      {
-       "region": "houston",
-       "district": "Houston",
-       "discipline": "CEI",
-       "discipline_full": "Construction Engineering Inspection (CEI)",
-       "title": "CEI services for the Houston District: IH 69 from SH 288 to Spur 527 (NHHIP Seg 3A; CSJ 0027-13-201)",
-       "location": "Houston District",
-       "wave": "Wave 2 December 2026",
-       "type": "SD",
-       "contracts": "1",
-       "max_value": "",
-       "oversight": true,
-       "change": "dropped"
-      }
-     ]
-    },
-    {
-     "region": "texas-statewide",
-     "region_name": "Texas Statewide",
-     "items": [
-      {
-       "region": "texas-statewide",
-       "district": "Materials and Tests Division",
-       "discipline": "MAT",
-       "discipline_full": "Materials Engineering (MAT)",
-       "title": "Materials Engineering for the Materials and Testing Division Asphalt Binder Section: Quality Monitoring Services for Materials Testing & Inspections - Sample Witnessing, Facility Inspection, Quality Control Data, and Plan Review",
-       "location": "Statewide",
-       "wave": "Wave 2 December 2026",
-       "type": "ID",
-       "contracts": "1",
-       "max_value": "$5,000,000",
-       "oversight": false,
-       "change": "dropped"
-      },
-      {
-       "region": "texas-statewide",
-       "district": "Materials and Tests Division",
-       "discipline": "MAT",
-       "discipline_full": "Materials Engineering (MAT)",
-       "title": "Materials engineering services for contractor option to Item 6",
-       "location": "Statewide",
-       "wave": "Wave 2 December 2026",
-       "type": "ID",
-       "contracts": "4",
-       "max_value": "$75,000",
-       "oversight": false,
-       "change": "dropped"
-      },
-      {
-       "region": "texas-statewide",
-       "district": "Alternative Delivery Division",
-       "discipline": "PcE",
-       "discipline_full": "Procurement Engineer (PcE)",
-       "title": "Procurement Engineering for Alternative Delivery Projects",
-       "location": "Statewide",
-       "wave": "Wave 2 December 2026",
-       "type": "ID",
-       "contracts": "2",
-       "max_value": "$20,000,000",
-       "oversight": false,
-       "change": "dropped"
-      },
-      {
-       "region": "texas-statewide",
-       "district": "Project Finance and Toll Operations Division",
-       "discipline": "ENGR",
-       "discipline_full": "Engineering, Other (ENGR)",
-       "title": "Toll planning, engineering, and design and toll engineering, support and oversight",
-       "location": "Statewide",
-       "wave": "Wave 2 December 2026",
-       "type": "ID",
-       "contracts": "2",
-       "max_value": "$7,500,000",
-       "oversight": false,
        "change": "dropped"
       }
      ]
