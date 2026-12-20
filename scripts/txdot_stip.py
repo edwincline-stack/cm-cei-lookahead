@@ -1,132 +1,176 @@
-"""Download TxDOT's current STIP highway project list and save it as data/txdot/stip.csv.
+"""Download TxDOT's STIP highway project lists and save them as CSV files.
 
-TxDOT publishes STIP project data only as Tableau views (no Excel or CSV link). This script
-finds the current revision's "Highway projects" Tableau view on the STIP page, downloads its
-CSV export, adds Region and District columns, and writes stip.csv plus stip-meta.json.
-Runs in GitHub Actions because txdot.gov is not reachable from the chat's environment.
+TxDOT publishes STIP project data only as Tableau views (no Excel or CSV link):
+  - the full 2027-2030 STIP highway table (TxDOT says it is updated daily), and
+  - the table for the current quarterly revision (for example the November 2026 revision).
+This script downloads both views' CSV exports, folds the funding rows into one row per
+project, adds a Region column, and writes:
+  data/txdot/stip.csv            full STIP, one row per project
+  data/txdot/stip-revision.csv   projects in the current revision
+  data/txdot/stip-meta.json      sources, revision name, row counts
+It runs in GitHub Actions because txdot.gov is not reachable from the chat's environment.
 """
-import csv, io, json, os, re, sys, http.cookiejar, urllib.request, urllib.parse
-from datetime import datetime, timezone
+import csv, io, json, os, re, sys, time, http.cookiejar, urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from txdot_regions import region_for
 
-OUT = "data/txdot/stip.csv"
-META = "data/txdot/stip-meta.json"
 PAGES = [
     "https://www.txdot.gov/projects/planning/stip/stip-2027-2030.html",
     "https://www.txdot.gov/projects/planning/stip/stip-dashboards.html",
 ]
-FALLBACK_VIEW = "https://tableau.txdot.gov/views/STIP2027-2030DataTable-Highway/eSTIPData"
+FULL_VIEW = "https://tableau.txdot.gov/views/STIP2027-2030DataTable-Highway/eSTIPData"
 MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December"
 UA = {"User-Agent": "Mozilla/5.0 (compatible; agency-watch/1.0)"}
+OUT_COLS = ["Region", "District", "County", "City", "MPO", "CSJ", "MPO Project Number", "Highway",
+            "Limits From", "Limits To", "Description", "Phase", "Categories", "TIP FY", "Revision",
+            "Status", "Project Sponsor", "Total Project Cost", "YOE Cost", "Funding In List"]
 
 jar = http.cookiejar.CookieJar()
 opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar))
 
 
-def get(url, timeout=90):
-    req = urllib.request.Request(url, headers=UA)
-    with opener.open(req, timeout=timeout) as r:
-        return r.read(), r.headers.get("Content-Type", "")
+def get(url, timeout=120):
+    with opener.open(urllib.request.Request(url, headers=UA), timeout=timeout) as r:
+        return r.read()
 
 
-def find_view():
-    """Return (view_url, revision_label, page_url)."""
+def find_revision_view():
+    """Return (view_url, revision_label, page_url) for the current revision's highway table."""
     for page in PAGES:
         try:
-            html = get(page)[0].decode("utf-8", "ignore")
+            html = get(page).decode("utf-8", "ignore")
         except Exception as e:
             print("page failed", page, e)
             continue
         links = re.findall(r'href="(https://tableau\.txdot\.gov/views/[^"?#]*DataTable-Highway[^"?#]*)', html)
-        rev = re.search(r"((?:%s) \d{4}) [Rr]evision" % MONTHS, html)
-        label = rev.group(1) + " revision" if rev else ""
+        links = [u for u in links if "Rev/" in u]
         if links:
-            # Prefer a revision-specific view (its name ends in e.g. Nov26Rev).
-            links.sort(key=lambda u: ("Rev" not in u.split("/")[-2], u))
-            view = links[0]
+            view = sorted(set(links))[0]
+            rev = re.search(r"((?:%s) \d{4}) [Rr]evision" % MONTHS, html)
+            label = rev.group(1) + " revision" if rev else ""
             if not label:
                 m = re.search(r"([A-Z][a-z]{2})(\d{2})Rev", view)
                 label = f"{m.group(1)} 20{m.group(2)} revision" if m else ""
             return view, label, page
-    return FALLBACK_VIEW, "", ""
+    return None, "", ""
 
 
-def tableau_csv(view):
-    """Download a Tableau view's CSV export (guest access)."""
-    base = view.split("?")[0]
-    try:
-        get(base + "?:embed=y&:showVizHome=no")  # sets the guest session cookie
-    except Exception as e:
-        print("embed page failed", e)
+def tableau_csv(view, tries=4):
+    """Download a Tableau view's CSV export (guest access). TxDOT's server sometimes refuses; retry."""
     last = None
-    for suffix in (".csv", ".csv?:showVizHome=no"):
+    for i in range(tries):
         try:
-            data, ctype = get(base + suffix, timeout=300)
-            text = data.decode("utf-8-sig", "ignore")
+            try:
+                get(view + "?:embed=y&:showVizHome=no")  # guest session cookie
+            except Exception:
+                pass
+            text = get(view + ".csv", timeout=600).decode("utf-8-sig", "ignore")
             if "<html" in text[:500].lower():
-                last = "got HTML, not CSV"
-                continue
+                raise RuntimeError("got a web page, not CSV")
             return text
         except Exception as e:
             last = e
-    raise SystemExit(f"Tableau CSV export failed for {base}: {last}")
+            print(f"try {i + 1} failed for {view}: {e}")
+            time.sleep(60)
+    raise RuntimeError(f"Tableau CSV export failed for {view}: {last}")
 
 
-def pick(cols, *words):
-    for c in cols:
-        lc = c.lower()
-        if all(w in lc for w in words):
-            return c
-    return None
+def num(s):
+    try:
+        return float(re.sub(r"[^\d.\-]", "", s or "") or 0)
+    except ValueError:
+        return 0.0
+
+
+def money(x):
+    return f"{x:,.0f}" if x else ""
+
+
+def projects(text):
+    """Fold Tableau's one-row-per-funding-source export into one row per project."""
+    rows = list(csv.DictReader(io.StringIO(text)))
+    out = {}
+    for r in rows:
+        g = lambda k: (r.get(k) or "").strip()
+        if g("Revision") == "All" or g("STATUS") == "All":
+            continue  # grand-total row
+        key = (g("CSJ"), g("MPO PROJECT NUMBER"), g("DISTRICT"), g("HIGHWAY NUMBER"),
+               g("LIMITS FROM"), g("LIMITS TO"), g("DESCRIPTION"))
+        p = out.get(key)
+        if p is None:
+            reg, dist = region_for(g("DISTRICT"), g("COUNTY"),
+                                   " ".join([g("HIGHWAY NUMBER"), g("DESCRIPTION")]))
+            p = out[key] = {
+                "Region": reg, "District": dist or g("DISTRICT").title(), "County": g("COUNTY").title(),
+                "City": g("CITY").title(), "MPO": g("MPO").title(), "CSJ": g("CSJ"),
+                "MPO Project Number": g("MPO PROJECT NUMBER"), "Highway": g("HIGHWAY NUMBER"),
+                "Limits From": g("LIMITS FROM"), "Limits To": g("LIMITS TO"),
+                "Description": g("DESCRIPTION"), "Phase": g("Phase"), "_cats": set(),
+                "TIP FY": g("TIP FY"), "Revision": g("Revision"), "Status": g("STATUS"),
+                "Project Sponsor": g("PROJECT SPONSOR"), "Total Project Cost": num(g("TOTAL PROJECT COST")),
+                "YOE Cost": 0.0, "_fund": 0.0, "_yoe": set()}
+        if g("CATEGORY"):
+            p["_cats"].add(g("CATEGORY"))
+        p["_fund"] += num(g("AMOUNT"))
+        # YOE Cost repeats on each funding row of a category; count it once per category.
+        if g("CATEGORY") not in p["_yoe"]:
+            p["_yoe"].add(g("CATEGORY"))
+            p["YOE Cost"] += num(g("YOE Cost"))
+        p["Total Project Cost"] = max(p["Total Project Cost"], num(g("TOTAL PROJECT COST")))
+    res = []
+    for p in out.values():
+        p["Categories"] = ", ".join(sorted(p.pop("_cats")))
+        p["Funding In List"] = money(p.pop("_fund"))
+        p.pop("_yoe")
+        p["Total Project Cost"] = money(p["Total Project Cost"])
+        p["YOE Cost"] = money(p["YOE Cost"])
+        res.append(p)
+    res.sort(key=lambda p: (p["Region"], p["District"], p["CSJ"] or "~", p["MPO Project Number"], p["Description"]))
+    return res, len(rows)
+
+
+def write(path, source, label, rows):
+    with open(path, "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["source", source])
+        w.writerow(["revision", label])
+        w.writerow(OUT_COLS)
+        for p in rows:
+            w.writerow([p.get(c, "") for c in OUT_COLS])
 
 
 def main():
-    view, label, page = find_view()
-    print("view:", view, "| revision:", label or "unknown")
-    text = tableau_csv(view)
-    rows = list(csv.DictReader(io.StringIO(text)))
-    if not rows:
-        raise SystemExit("Tableau CSV had no rows")
-    cols = list(rows[0].keys())
-    print("columns:", cols, "rows:", len(rows))
-
-    # Long format (Measure Names / Measure Values): pivot back to one row per project.
-    if "Measure Names" in cols and "Measure Values" in cols:
-        keys = [c for c in cols if c not in ("Measure Names", "Measure Values")]
-        wide = {}
-        for r in rows:
-            k = tuple(r[c] for c in keys)
-            wide.setdefault(k, dict(zip(keys, k)))[r["Measure Names"]] = r["Measure Values"]
-        rows = list(wide.values())
-        cols = keys + sorted({c for r in rows for c in r} - set(keys))
-
-    dcol = pick(cols, "district") or pick(cols, "dist")
-    ccol = pick(cols, "county") or pick(cols, "cnty")
-    tcols = [c for c in cols if any(w in c.lower() for w in ("hwy", "highway", "limit", "descr", "project"))]
-    out_cols = ["Region", "District"] + [c for c in cols if c not in ("Region", "District")]
-    for r in rows:
-        txt = " ".join(r.get(c, "") for c in tcols)
-        reg, dist = region_for(r.get(dcol, "") if dcol else "", r.get(ccol, "") if ccol else "", txt)
-        r["Region"], r["District"] = reg, dist or r.get(dcol, "")
-
-    # Stable order, so a re-sorted export doesn't look like a change.
-    kcol = pick(cols, "csj") or pick(cols, "control")
-    rows.sort(key=lambda r: ((r.get(kcol, "") if kcol else ""), [r.get(c, "") for c in cols]))
     os.makedirs("data/txdot", exist_ok=True)
-    with open(OUT, "w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f)
-        w.writerow(["source", view.split("?")[0]])
-        w.writerow(["revision", label])
-        w.writerow(out_cols)
-        for r in rows:
-            w.writerow([r.get(c, "") for c in out_cols])
-    meta = {"source": view.split("?")[0], "page": page, "revision": label, "rows": len(rows),
-            "columns": out_cols, "district_column": dcol, "county_column": ccol}
-    # Keep the fetch time out of the meta file so an unchanged list makes no commit.
-    json.dump(meta, open(META, "w"), indent=1)
+    meta_path = "data/txdot/stip-meta.json"
+    meta = json.load(open(meta_path)) if os.path.exists(meta_path) else {}
+    meta.pop("columns", None); meta.pop("district_column", None); meta.pop("county_column", None)
+    view, label, page = find_revision_view()
+    print("revision view:", view, "|", label or "revision name not found")
+    ok = 0
+    for name, src, path in (("revision", view, "data/txdot/stip-revision.csv"),
+                            ("full", FULL_VIEW, "data/txdot/stip.csv")):
+        if not src:
+            print("no", name, "view found")
+            continue
+        try:
+            rows, raw = projects(tableau_csv(src))
+        except Exception as e:
+            print(e)
+            continue
+        if not rows:
+            print(name, "export had no project rows; keeping the old file")
+            continue
+        write(path, src, label, rows)
+        meta[name] = {"source": src, "revision": label, "projects": len(rows), "export_rows": raw,
+                      "regions": {r: sum(1 for p in rows if p["Region"] == r) for r in sorted({p["Region"] for p in rows})}}
+        ok += 1
+    meta["page"] = page
+    meta["current_revision"] = label
+    json.dump(meta, open(meta_path, "w"), indent=1)
     print(json.dumps(meta, indent=1))
+    if not ok:
+        raise SystemExit("No STIP table could be downloaded this run.")
 
 
 if __name__ == "__main__":
