@@ -1,33 +1,35 @@
 {
  "source": "https://tableau.txdot.gov/views/STIP2027-2030DataTable-HighwayProjectNov26Rev/eSTIPData",
  "page": "https://www.txdot.gov/projects/planning/stip/stip-2027-2030.html",
- "revision": "November 2026 revision",
+ "revision": {
+  "source": "https://tableau.txdot.gov/views/STIP2027-2030DataTable-HighwayProjectNov26Rev/eSTIPData",
+  "revision": "November 2026 revision",
+  "projects": 265,
+  "export_rows": 2025,
+  "regions": {
+   "austin": 13,
+   "houston": 21,
+   "north-texas": 132,
+   "san-antonio": 19,
+   "texas-statewide": 76,
+   "west-texas": 4
+  }
+ },
  "rows": 2025,
- "columns": [
-  "Region",
-  "District",
-  "ATTRIBUTE",
-  "CATEGORY",
-  "CITY",
-  "COUNTY",
-  "CSJ",
-  "DESCRIPTION",
-  "DISTRICT",
-  "HIGHWAY NUMBER",
-  "LIMITS FROM",
-  "LIMITS TO",
-  "MPO",
-  "MPO PROJECT NUMBER",
-  "Phase",
-  "PROJECT SPONSOR",
-  "Revision",
-  "STATUS",
-  "TIP FY",
-  "Max. TIP FY",
-  "AMOUNT",
-  "TOTAL PROJECT COST",
-  "YOE Cost"
- ],
- "district_column": "DISTRICT",
- "county_column": "COUNTY"
+ "full": {
+  "source": "https://tableau.txdot.gov/views/STIP2027-2030DataTable-Highway/eSTIPData",
+  "revision": "November 2026 revision",
+  "projects": 964,
+  "export_rows": 7895,
+  "regions": {
+   "austin": 45,
+   "east-texas": 26,
+   "houston": 169,
+   "north-texas": 438,
+   "san-antonio": 107,
+   "texas-statewide": 122,
+   "west-texas": 57
+  }
+ },
+ "current_revision": "November 2026 revision"
 }
