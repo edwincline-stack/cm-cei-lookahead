@@ -22,6 +22,7 @@ jobs:
         run: |
           pip install --quiet openpyxl
           mkdir -p data/txdot
+          cp data/txdot/projected-contracts.csv /tmp/projected-contracts-old.csv 2>/dev/null || true
           python - <<'PY'
           import csv, io, re, urllib.request
           import openpyxl
@@ -46,14 +47,20 @@ jobs:
                           w.writerow(cells)
           PY
 
-      - name: Commit if changed
+      - name: Compare with the last copy, by region
+        run: python scripts/txdot_changes.py projected-contracts /tmp/projected-contracts-old.csv data/txdot/projected-contracts.csv
+
+      - name: Commit
         run: |
           git config user.name "txdot-list-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/txdot/projected-contracts.csv
+          msg="TxDOT projected contracts list checked"
+          git diff --quiet -- data/txdot/projected-contracts.csv || msg="TxDOT projected contracts list changed"
+          git add data/txdot/projected-contracts.csv data/txdot/txdot-changes.json
           if git diff --cached --quiet; then
-            echo "No change in the list."
+            echo "Nothing to commit."
           else
-            git commit -m "TxDOT projected contracts list changed"
+            git commit -m "$msg"
+            git pull --rebase --quiet
             git push
           fi

@@ -1,0 +1,45 @@
+{
+  "_about": "How TxDOT districts and counties map to Ed's Agency Watch regions. Districts come from each regional watch's list of TxDOT district lettings (Dec 2026). County overrides win over the district. Division and statewide items go to Texas Statewide. Louisiana has its own watch and no TxDOT items.",
+  "regions": {
+    "north-texas": "North Texas (DFW)",
+    "houston": "Houston",
+    "austin": "Austin",
+    "san-antonio": "San Antonio and South Texas",
+    "west-texas": "West Texas and Panhandle",
+    "east-texas": "East Texas",
+    "texas-statewide": "Texas Statewide",
+    "louisiana": "Louisiana"
+  },
+  "districts": {
+    "Dallas": "north-texas", "Fort Worth": "north-texas", "Paris": "north-texas",
+    "Waco": "north-texas", "Wichita Falls": "north-texas", "Brownwood": "north-texas",
+    "Houston": "houston", "Bryan": "houston", "Yoakum": "houston",
+    "Austin": "austin",
+    "San Antonio": "san-antonio", "Corpus Christi": "san-antonio", "Laredo": "san-antonio", "Pharr": "san-antonio",
+    "El Paso": "west-texas", "Odessa": "west-texas", "Lubbock": "west-texas", "Abilene": "west-texas",
+    "San Angelo": "west-texas", "Amarillo": "west-texas", "Childress": "west-texas",
+    "Tyler": "east-texas", "Atlanta": "east-texas", "Lufkin": "east-texas", "Beaumont": "east-texas"
+  },
+  "county_overrides": {
+    "Chambers": "houston",
+    "Liberty": "houston"
+  },
+  "text_overrides": [
+    {"district": "Beaumont", "contains": "SH 99", "region": "houston",
+     "why": "SH 99 (Grand Parkway) in the Beaumont District runs through Chambers and Liberty counties, which the Houston watch covers."}
+  ],
+  "district_codes": {
+    "PAR": "Paris", "FTW": "Fort Worth", "WFS": "Wichita Falls", "AMA": "Amarillo", "LBB": "Lubbock",
+    "ODA": "Odessa", "SJT": "San Angelo", "ABL": "Abilene", "WAC": "Waco", "TYL": "Tyler",
+    "LFK": "Lufkin", "HOU": "Houston", "YKM": "Yoakum", "AUS": "Austin", "SAT": "San Antonio",
+    "CRP": "Corpus Christi", "BMT": "Beaumont", "BWD": "Brownwood", "BRY": "Bryan", "DAL": "Dallas",
+    "ATL": "Atlanta", "ELP": "El Paso", "CHS": "Childress", "LRD": "Laredo", "PHR": "Pharr"
+  },
+  "district_numbers": {
+    "1": "Paris", "2": "Fort Worth", "3": "Wichita Falls", "4": "Amarillo", "5": "Lubbock",
+    "6": "Odessa", "7": "San Angelo", "8": "Abilene", "9": "Waco", "10": "Tyler",
+    "11": "Lufkin", "12": "Houston", "13": "Yoakum", "14": "Austin", "15": "San Antonio",
+    "16": "Corpus Christi", "17": "Bryan", "18": "Dallas", "19": "Atlanta", "20": "Beaumont",
+    "21": "Pharr", "22": "Laredo", "23": "Brownwood", "24": "El Paso", "25": "Childress"
+  }
+}
