@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [claude/project-thread-t8z2pm]
-    paths: [".github/workflows/txdot-stip.yml", "scripts/txdot_stip.py"]
+    paths: [".github/workflows/txdot-stip.yml", "scripts/txdot_stip.py", "scripts/txdot_changes.py"]
 
 permissions:
   contents: write
@@ -23,16 +23,26 @@ jobs:
 
       - name: Download the STIP highway project list
         run: |
+          cp data/txdot/stip.csv /tmp/stip-old.csv 2>/dev/null || true
+          cp data/txdot/stip-revision.csv /tmp/stip-revision-old.csv 2>/dev/null || true
           python scripts/txdot_stip.py
 
-      - name: Commit if changed
+      - name: Compare with the last copy, by region
+        run: |
+          python scripts/txdot_changes.py stip /tmp/stip-old.csv data/txdot/stip.csv
+          python scripts/txdot_changes.py stip-revision /tmp/stip-revision-old.csv data/txdot/stip-revision.csv
+
+      - name: Commit
         run: |
           git config user.name "txdot-list-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/txdot/stip.csv data/txdot/stip-revision.csv data/txdot/stip-meta.json
+          msg="TxDOT STIP checked"
+          git diff --quiet -- data/txdot/stip.csv data/txdot/stip-revision.csv || msg="TxDOT STIP changed"
+          git add data/txdot/stip.csv data/txdot/stip-revision.csv data/txdot/stip-meta.json data/txdot/txdot-changes.json
           if git diff --cached --quiet; then
-            echo "No change in the STIP."
+            echo "Nothing to commit."
           else
-            git commit -m "TxDOT STIP list changed"
+            git commit -m "$msg"
+            git pull --rebase --quiet
             git push
           fi
