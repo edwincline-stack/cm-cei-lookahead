@@ -1,10 +1,11 @@
-name: TxDOT STIP weekly copy
+name: TxDOT STIP monthly copy
 
 on:
   schedule:
-    # Monday, with Tuesday and Wednesday as back-ups: TxDOT's Tableau server sometimes refuses
-    # connections for hours. A back-up run stops at once when this week's copy is already in.
-    - cron: "40 13 * * 1,2,3"
+    # Monthly (Ed, Dec 22): the 1st, with the 2nd and 3rd as back-ups, 7:40 AM Central (CST).
+    # TxDOT revises the STIP about quarterly. Its Tableau server sometimes refuses connections
+    # for hours, so a back-up run stops at once when this month's copy is already in.
+    - cron: "40 13 1,2,3 * *"
   workflow_dispatch:
 
 permissions:
@@ -20,19 +21,19 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Skip if this week's copy is already in
+      - name: Skip if this month's copy is already in
         id: done
         run: |
           python - <<'PY' >> "$GITHUB_OUTPUT"
           import json, datetime
           today = datetime.date.today()
-          monday = today - datetime.timedelta(days=today.weekday())
+          first = today.replace(day=1)
           try:
               checked = json.load(open("data/txdot/txdot-changes.json"))["lists"]["stip"]["checked"]
           except Exception:
               checked = ""
           manual = "${{ github.event_name }}" == "workflow_dispatch"
-          print("skip=" + ("true" if checked >= monday.isoformat() and not manual else "false"))
+          print("skip=" + ("true" if checked >= first.isoformat() and not manual else "false"))
           PY
 
       - name: Download the STIP highway project list
