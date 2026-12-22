@@ -1,8 +1,9 @@
-name: TxDOT UTP weekly copy
+name: TxDOT UTP copy (March and September)
 
 on:
   schedule:
-    - cron: "55 13 * * 1"
+    # Twice a year: Sep 15, after the Aug 31 adoption, and Mar 15, for mid-year updates.
+    - cron: "55 13 15 3,9 *"
   workflow_dispatch:
   push:
     branches: ["claude/txdot-utp-*"]
@@ -23,7 +24,7 @@ jobs:
 
       - name: Download the UTP project list
         run: |
-          pip install --quiet openpyxl
+          pip install --quiet openpyxl cryptography
           cp data/txdot/utp.csv /tmp/utp-old.csv 2>/dev/null || true
           python scripts/txdot_utp.py
 

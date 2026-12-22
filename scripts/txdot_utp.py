@@ -7,7 +7,7 @@ District columns, and writes:
   data/txdot/utp-meta.json  source, UTP year, row count, counts by region, other files posted
 It runs in GitHub Actions because txdot.gov is not reachable from the chat's environment.
 """
-import csv, io, json, os, re, sys, urllib.request
+import csv, io, json, os, re, ssl, sys, urllib.error, urllib.parse, urllib.request
 import openpyxl
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -18,9 +18,37 @@ FALLBACK = "https://ftp.txdot.gov/pub/txdot/get-involved/tpp/utp/2027utp-searcha
 UA = {"User-Agent": "Mozilla/5.0 (compatible; agency-watch/1.0)"}
 
 
+def _with_intermediate(host):
+    """ftp.txdot.gov sends its certificate without the intermediate one. Fetch that intermediate
+    from the address named in the certificate (its AIA "CA Issuers" entry) and use it only as a
+    link to the system's own trusted root certificates, so the chain is still fully checked."""
+    from cryptography import x509
+    from cryptography.hazmat.primitives.serialization import Encoding
+    leaf = x509.load_pem_x509_certificate(ssl.get_server_certificate((host, 443)).encode())
+    aia = leaf.extensions.get_extension_for_class(x509.AuthorityInformationAccess).value
+    issuers = [d.access_location.value for d in aia
+               if d.access_method == x509.oid.AuthorityInformationAccessOID.CA_ISSUERS]
+    der = urllib.request.urlopen(issuers[0], timeout=60).read()
+    try:
+        inter = x509.load_der_x509_certificate(der)
+    except ValueError:
+        inter = x509.load_pem_x509_certificate(der)
+    ctx = ssl.create_default_context()  # system roots, hostname check and full verification stay on
+    ctx.load_verify_locations(cadata=inter.public_bytes(Encoding.PEM).decode())
+    return ctx
+
+
 def get(url, timeout=300):
-    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout) as r:
-        return r.read()
+    req = urllib.request.Request(url, headers=UA)
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return r.read()
+    except urllib.error.URLError as e:
+        if "CERTIFICATE_VERIFY_FAILED" not in str(e):
+            raise
+        ctx = _with_intermediate(urllib.parse.urlparse(url).hostname)
+        with urllib.request.urlopen(req, timeout=timeout, context=ctx) as r:
+            return r.read()
 
 
 def clean(c):
