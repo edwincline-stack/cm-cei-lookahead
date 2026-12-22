@@ -1,0 +1,33 @@
+{
+ "source": "https://ftp.txdot.gov/pub/txdot/get-involved/tpp/utp/2027utp-searchable.xlsx",
+ "page": "https://www.txdot.gov/projects/planning/utp/utp-document-library.html",
+ "utp_year": "2027",
+ "projects": 474,
+ "columns": [
+  "Region",
+  "District Name",
+  "TxDOT District",
+  "Highway",
+  "Project ID (CSJ)",
+  "Est. Let Date Range",
+  "County",
+  "Limits From",
+  "Limits To",
+  "UTP Action",
+  "Est. Construction Cost",
+  "Authorized Funding Category 2",
+  "Authorized Funding Category 4",
+  "Authorized Funding Category 12"
+ ],
+ "regions": {
+  "austin": 40,
+  "east-texas": 51,
+  "houston": 72,
+  "north-texas": 153,
+  "san-antonio": 83,
+  "west-texas": 75
+ },
+ "other_files_for_year": [
+  "https://ftp.txdot.gov/pub/txdot/get-involved/tpp/utp/2027utp.pdf"
+ ]
+}
