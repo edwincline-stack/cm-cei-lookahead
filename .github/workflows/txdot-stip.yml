@@ -2,7 +2,9 @@ name: TxDOT STIP weekly copy
 
 on:
   schedule:
-    - cron: "40 13 * * 1"
+    # Monday, with Tuesday and Wednesday as back-ups: TxDOT's Tableau server sometimes refuses
+    # connections for hours. A back-up run stops at once when this week's copy is already in.
+    - cron: "40 13 * * 1,2,3"
   workflow_dispatch:
 
 permissions:
@@ -18,18 +20,36 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Skip if this week's copy is already in
+        id: done
+        run: |
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, datetime
+          today = datetime.date.today()
+          monday = today - datetime.timedelta(days=today.weekday())
+          try:
+              checked = json.load(open("data/txdot/txdot-changes.json"))["lists"]["stip"]["checked"]
+          except Exception:
+              checked = ""
+          manual = "${{ github.event_name }}" == "workflow_dispatch"
+          print("skip=" + ("true" if checked >= monday.isoformat() and not manual else "false"))
+          PY
+
       - name: Download the STIP highway project list
+        if: steps.done.outputs.skip != 'true'
         run: |
           cp data/txdot/stip.csv /tmp/stip-old.csv 2>/dev/null || true
           cp data/txdot/stip-revision.csv /tmp/stip-revision-old.csv 2>/dev/null || true
           python scripts/txdot_stip.py
 
       - name: Compare with the last copy, by region
+        if: steps.done.outputs.skip != 'true'
         run: |
           python scripts/txdot_changes.py stip /tmp/stip-old.csv data/txdot/stip.csv
           python scripts/txdot_changes.py stip-revision /tmp/stip-revision-old.csv data/txdot/stip-revision.csv
 
       - name: Commit
+        if: steps.done.outputs.skip != 'true'
         run: |
           git config user.name "txdot-list-bot"
           git config user.email "actions@users.noreply.github.com"

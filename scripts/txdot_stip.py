@@ -56,7 +56,7 @@ def find_revision_view():
     return None, "", ""
 
 
-def tableau_csv(view, tries=4):
+def tableau_csv(view, tries=6):
     """Download a Tableau view's CSV export (guest access). TxDOT's server sometimes refuses; retry."""
     last = None
     for i in range(tries):
@@ -72,7 +72,7 @@ def tableau_csv(view, tries=4):
         except Exception as e:
             last = e
             print(f"try {i + 1} failed for {view}: {e}")
-            time.sleep(60)
+            time.sleep(120)
     raise RuntimeError(f"Tableau CSV export failed for {view}: {last}")
 
 
