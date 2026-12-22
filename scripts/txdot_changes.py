@@ -20,6 +20,8 @@ LISTS = {
                             "page": "https://www.txdot.gov/business/peps.html"},
     "stip": {"name": "TxDOT STIP (2027-2030 highway projects)",
              "page": "https://www.txdot.gov/projects/planning/stip/stip-2027-2030.html"},
+    "utp": {"name": "TxDOT UTP (10-year plan, listed projects)",
+            "page": "https://www.txdot.gov/projects/planning/utp/utp-document-library.html"},
     "stip-revision": {"name": "TxDOT STIP current revision",
                       "page": "https://www.txdot.gov/projects/planning/stip/stip-2027-2030.html"},
 }
@@ -151,6 +153,55 @@ def diff_stip(old, new):
     return out
 
 
+# ---------- UTP ----------
+
+def read_utp(path):
+    if not path or path == "-" or not os.path.exists(path):
+        return None, {}
+    lines = open(path, encoding="utf-8").read().splitlines()
+    label = ""
+    for l in lines[:2]:
+        if l.startswith("revision,"):
+            label = l.split(",", 1)[1].strip().strip('"')
+    items = {}
+    for d in csv.DictReader(lines[2:]):
+        csj = d.get("Project ID (CSJ)", "").strip()
+        if not csj:
+            continue
+        cost = num(d.get("Est. Construction Cost", ""))
+        let = d.get("Est. Let Date Range", "")
+        m = re.search(r"(\d{4})", let)
+        cats = [c.replace("Authorized Funding ", "") for c in d if c.startswith("Authorized Funding") and num(d[c])]
+        items[csj] = {
+            "region": d["Region"], "district": d["District Name"], "county": d.get("County", ""), "csj": csj,
+            "highway": d.get("Highway", ""),
+            "limits": " to ".join(x for x in (d.get("Limits From", ""), d.get("Limits To", "")) if x),
+            "title": " to ".join(x for x in (d.get("Limits From", ""), d.get("Limits To", "")) if x),
+            "fy": let.replace("FY ", ""), "let_n": int(m.group(1)) if m else 0, "action": d.get("UTP Action", ""),
+            "phase": "", "cost_n": cost, "cost": f"${cost:,.0f}" if cost else "", "categories": ", ".join(cats),
+            "large": cost >= LARGE,
+        }
+    return label, items
+
+
+def diff_utp(old, new):
+    out = []
+    for k, n in new.items():
+        o = old.get(k)
+        if o is None:
+            out.append(dict(n, change="added"))
+        elif n["let_n"] and o["let_n"] and n["let_n"] != o["let_n"]:
+            out.append(dict(n, change="moved up" if n["let_n"] < o["let_n"] else "moved back", was=f'FY {o["fy"]}'))
+        elif o["cost_n"] and abs(n["cost_n"] - o["cost_n"]) >= max(1_000_000, 0.1 * o["cost_n"]):
+            out.append(dict(n, change="cost changed", was=o["cost"]))
+    for k, o in old.items():
+        if k not in new:
+            out.append(dict(o, change="dropped"))
+    for x in out:
+        x["rank"] = (0 if x["large"] else 1, -x["cost_n"], x["csj"])
+    return out
+
+
 # ---------- output ----------
 
 def group(changes):
@@ -161,6 +212,7 @@ def group(changes):
             c.pop("rank", None)
             c.pop("cost_n", None)
             c.pop("wave_n", None)
+            c.pop("let_n", None)
         if items:
             groups.append({"region": reg, "region_name": region_name(reg), "items": items})
     return groups
@@ -179,6 +231,11 @@ def main():
         odate, old = read_pcl(old_path)
         ndate, new = read_pcl(new_path)
         changes = diff_pcl(old, new) if odate is not None else []
+        count = len(new)
+    elif lid == "utp":
+        odate, old = read_utp(old_path)
+        ndate, new = read_utp(new_path)
+        changes = diff_utp(old, new) if odate is not None else []
         count = len(new)
     else:
         odate, old = read_stip(old_path)
@@ -204,15 +261,17 @@ def main():
     else:
         sw.sort(key=lambda x: -x["cost_n"])
     for x in sw:
-        x.pop("cost_n", None); x.pop("wave_n", None)
+        x.pop("cost_n", None); x.pop("wave_n", None); x.pop("let_n", None)
     data["lists"][lid]["statewide_now"] = sw[:12]
     data["lists"][lid]["statewide_count"] = len(sw)
-    if lid == "stip-revision":
-        # What the current revision holds: the largest projects in each region.
-        hl = sorted(new.values(), key=lambda x: -x["cost_n"])
+    if lid in ("stip-revision", "utp"):
+        # What the list holds now: the largest projects in each region
+        # (for the UTP, the largest new authorizations).
+        hl = sorted((x for x in new.values() if lid != "utp" or x["action"] == "New Authorization"),
+                    key=lambda x: -x["cost_n"])
         data["lists"][lid]["highlights"] = [
             {"region": reg, "region_name": region_name(reg),
-             "items": [{k: v for k, v in x.items() if k != "cost_n"} for x in hl if x["region"] == reg][:5]}
+             "items": [{k: v for k, v in x.items() if k not in ("cost_n", "let_n")} for x in hl if x["region"] == reg][:5]}
             for reg in ORDER if any(x["region"] == reg for x in hl)]
     data["updated"] = checked
     os.makedirs(os.path.dirname(OUT), exist_ok=True)

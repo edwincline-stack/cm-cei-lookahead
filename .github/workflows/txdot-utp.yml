@@ -5,9 +5,6 @@ on:
     # Twice a year: Sep 15, after the Aug 31 adoption, and Mar 15, for mid-year updates.
     - cron: "55 13 15 3,9 *"
   workflow_dispatch:
-  push:
-    branches: ["claude/txdot-utp-*"]
-    paths: [".github/workflows/txdot-utp.yml", "scripts/txdot_utp.py", "scripts/txdot_changes.py"]
 
 permissions:
   contents: write
@@ -28,15 +25,22 @@ jobs:
           cp data/txdot/utp.csv /tmp/utp-old.csv 2>/dev/null || true
           python scripts/txdot_utp.py
 
+      - name: Compare with the last copy, by region
+        run: python scripts/txdot_changes.py utp /tmp/utp-old.csv data/txdot/utp.csv
+
       - name: Commit
         run: |
           git config user.name "txdot-list-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/txdot/utp.csv data/txdot/utp-meta.json
+          msg="TxDOT UTP checked"
+          git diff --quiet -- data/txdot/utp.csv || msg="TxDOT UTP changed"
+          # keep the landing page's copy current (edwincline.com/agency-watch)
+          cp data/txdot/txdot-changes.json agency-watch/txdot-changes.json
+          git add data/txdot/utp.csv data/txdot/utp-meta.json data/txdot/txdot-changes.json agency-watch/txdot-changes.json
           if git diff --cached --quiet; then
             echo "Nothing to commit."
           else
-            git commit -m "TxDOT UTP copied"
+            git commit -m "$msg"
             git pull --rebase --quiet
             git push
           fi
