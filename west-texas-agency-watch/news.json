@@ -60,18 +60,6 @@
   "db": false
  },
  {
-  "id": "lubbock-transfer-station-rfp-20261221",
-  "date": "2026-12-21",
-  "agency": "City of Lubbock",
-  "headline": "City seeks construction proposals for a $27.8M solid waste transfer station and private drive (RFP27-20151-TF)",
-  "why": "A two-year build after award that needs construction-phase inspection and materials testing from spring 2027.",
-  "state": "Proposals due Jan 14, 2027",
-  "url": "https://app.govly.com/public/opportunities/17520223",
-  "src": "Govly listing of ESBD notice",
-  "pm": false,
-  "db": false
- },
- {
   "id": "randall-county-justice-center-gmp-20261222",
   "date": "2026-12-22",
   "agency": "Randall County",
@@ -120,66 +108,6 @@
   "db": false
  },
  {
-  "id": "fort-bliss-shipping-receiving-bldg-20261212",
-  "date": "2026-12-12",
-  "agency": "U.S. Army (Fort Bliss)",
-  "headline": "Army seeks bids for a shipping and receiving building at Fort Bliss",
-  "why": "A federal construction award in spring 2027 that opens quality control, inspection and testing subcontract work.",
-  "state": "Bids due Feb 9, 2027",
-  "url": "https://app.govly.com/public/signals/278940",
-  "src": "Govly signal",
-  "pm": false,
-  "db": false
- },
- {
-  "id": "el-paso-county-escarate-park-cmar-20261217",
-  "date": "2026-12-17",
-  "agency": "El Paso County",
-  "headline": "County plans a construction-manager-at-risk procurement for Escarate Park starting in January, with award by about July 2027",
-  "why": "A bond-funded park build with a CMAR to be picked in 2027; owner's-rep, inspection and testing support fit once construction starts.",
-  "state": "CMAR RFQ expected Jan 2027",
-  "url": "https://app.govly.com/public/meetings/148883",
-  "src": "Govly meeting summary",
-  "pm": false,
-  "db": false
- },
- {
-  "id": "el-paso-county-san-felipe-ohv-park-20261217",
-  "date": "2026-12-17",
-  "agency": "El Paso County",
-  "headline": "San Felipe Off-Highway Vehicle Park Phase 2 opens for competitive sealed proposals",
-  "why": "A county park construction package with award possible in March 2027, setting up inspection and materials testing needs.",
-  "state": "Proposals due Jan 28, 2027",
-  "url": "https://app.govly.com/public/meetings/148883",
-  "src": "Govly meeting summary",
-  "pm": false,
-  "db": false
- },
- {
-  "id": "lubbock-mpo-build-grant-us84-loop88-20261215",
-  "date": "2026-12-15",
-  "agency": "Lubbock MPO",
-  "headline": "MPO plans to refresh a BUILD grant application for US 84 or Loop 88 after TxDOT reopened the opportunity",
-  "why": "A federal grant would speed a TxDOT corridor project in Lubbock that needs CEI; staff return for authorization in January.",
-  "state": "Back in January",
-  "url": "https://app.govly.com/public/meetings/146808",
-  "src": "Govly meeting summary",
-  "pm": false,
-  "db": false
- },
- {
-  "id": "el-paso-fire-station-28-zoo-20261215",
-  "date": "2026-12-15",
-  "agency": "City of El Paso",
-  "headline": "Council approves a $1.99M Keystone task order for Fire Station 28 renovations and $572,615 more for the Zoo endangered species project",
-  "why": "Bond-funded building work from the 2019 public safety and 2012 Quality of Life bonds is moving into construction; watch for more facility packages.",
-  "state": "Approved",
-  "url": "https://app.govly.com/public/signals/279145",
-  "src": "Govly meeting summary",
-  "pm": false,
-  "db": false
- },
- {
   "id": "hhsc-panhandle-state-hospital-20261217",
   "date": "2026-12-17",
   "agency": "Texas HHSC (Amarillo)",
@@ -200,18 +128,6 @@
   "state": "News report",
   "url": "https://lubbocklights.com/ledger-2026-12-18/",
   "src": "Lubbock Lights",
-  "pm": false,
-  "db": false
- },
- {
-  "id": "san-angelo-sunset-utility-seal-coat-20261215",
-  "date": "2026-12-15",
-  "agency": "City of San Angelo",
-  "headline": "Council awards $10.09M Sunset utility rehabilitation to Darnell Construction and $6.11M 2027 seal-coat program to Ronald B. Wagner",
-  "why": "Two construction awards that set up inspection and materials testing needs through 2027; Tom Green County adds about $2M to the seal coat.",
-  "state": "Awarded",
-  "url": "https://app.govly.com/public/meetings/147148",
-  "src": "Govly meeting summary",
   "pm": false,
   "db": false
  },
@@ -320,42 +236,6 @@
   "state": "On agenda",
   "url": "https://cbs4local.com/resources/pdf/c22ddd71-7cf4-48c6-b1a8-21741b4eed41-Meetings1260Agenda_20261203000814272.pdf",
   "src": "County agenda, copy posted by CBS4",
-  "pm": false,
-  "db": false
- },
- {
-  "id": "wtx-n8",
-  "date": "2026-12-07",
-  "agency": "El Paso County",
-  "headline": "Bond project update pulled from the Dec 7 court meeting, with a fuller update planned later, meeting summary says",
-  "why": "The 2024 bond (parks, animal care, forensics) is moving; the next update should show which projects are ready for construction.",
-  "state": "Meeting held",
-  "url": "https://app.govly.com/public/signals/270065",
-  "src": "Govly meeting summary",
-  "pm": false,
-  "db": false
- },
- {
-  "id": "wtx-n9",
-  "date": "2026-12-07",
-  "agency": "City of El Paso",
-  "headline": "Council work session hears El Paso Water's Dell City water import plan ($2-4B, supply from 2050) and bridge capital needs",
-  "why": "Long-range water supply program and a $72.5M international bridges capital plan; no procurement action taken.",
-  "state": "Meeting held",
-  "url": "https://app.govly.com/public/meetings/141318",
-  "src": "Govly meeting summary",
-  "pm": false,
-  "db": false
- },
- {
-  "id": "wtx-n10",
-  "date": "2026-12-08",
-  "agency": "City of Amarillo",
-  "headline": "Council moves capital funds from the Sims Building streetscape to the police department's fourth-floor remodel",
-  "why": "A facility remodel that outgrew its scope; the airport reinvestment zone for a manufacturing project returns Jan 12.",
-  "state": "Meeting held",
-  "url": "https://app.govly.com/public/signals/272466",
-  "src": "Govly meeting summary",
   "pm": false,
   "db": false
  },

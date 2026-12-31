@@ -360,42 +360,6 @@
   "db": false
  },
  {
-  "id": "hn14",
-  "date": "2026-12-16",
-  "agency": "City of Houston (Public Works)",
-  "headline": "RFQ for design of Denver Harbor drainage improvements (PES-2026-0020) is open, due Jan 21, 2027",
-  "why": "Design work for a drainage project; construction and inspection would follow in 2028 or later.",
-  "state": "Announced",
-  "url": "https://contractradar.io/posts/048e47de-bde9-48a6-9f07-a602b1758b55",
-  "src": "ContractRadar listing",
-  "pm": false,
-  "db": false
- },
- {
-  "id": "hn15",
-  "date": "2026-12-16",
-  "agency": "City of Houston (Public Works)",
-  "headline": "Bids open for a 24-inch waterline along Highway 3 (due Jan 7) and Harwin/Hillcroft intersection reconstruction (due Dec 17)",
-  "why": "Construction awards to follow early 2027, bringing inspection and materials testing needs.",
-  "state": "Announced",
-  "url": "https://contractradar.io/posts/31736df6-ec46-4b63-8ab3-2f17debf97e1",
-  "src": "ContractRadar listing",
-  "pm": false,
-  "db": false
- },
- {
-  "id": "hn16",
-  "date": "2026-12-16",
-  "agency": "City of Sugar Land",
-  "headline": "Sugar Land bids the South of the Brazos wastewater diversion (due Jan 14) and water distribution rehabilitation (due Jan 21)",
-  "why": "Utility construction starting in 2027 that may need inspection and testing support.",
-  "state": "Announced",
-  "url": "https://contractradar.io/posts/c3cc7e2c-5a77-4aec-ade1-ed42dae6a807",
-  "src": "ContractRadar listing",
-  "pm": false,
-  "db": false
- },
- {
   "id": "hn17",
   "date": "2026-11-05",
   "agency": "Cy-Fair ISD",

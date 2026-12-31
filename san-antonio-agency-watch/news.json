@@ -48,30 +48,6 @@
   "db": false
  },
  {
-  "id": "san-antonio-drainage-bond-list-20261216",
-  "date": "2026-12-16",
-  "agency": "City of San Antonio",
-  "headline": "Drainage and flood control bond committee approved its 2027-2032 project list and added a priority list including $2M for Frio City Road Outfall Phase 2 design",
-  "why": "Sets the stormwater bond projects that move to design and then CM, inspection and testing from 2028; council takes up the drainage program and fee in February.",
-  "state": "Committee recommendation",
-  "url": "https://app.govly.com/public/signals/280364",
-  "src": "Govly meeting summary",
-  "pm": true,
-  "db": false
- },
- {
-  "id": "laredo-world-trade-bridge-20261216",
-  "date": "2026-12-16",
-  "agency": "City of Laredo",
-  "headline": "World Trade Bridge expansion is on schedule, with phase-one construction set to start July 12, 2027, port of entry committee heard",
-  "why": "A border-crossing build that will need CEI, inspection and materials testing; the city is also preparing an RFP for a toll technology consultant.",
-  "state": "Construction July 2027",
-  "url": "https://app.govly.com/public/signals/279904",
-  "src": "Govly meeting summary",
-  "pm": false,
-  "db": false
- },
- {
   "id": "brownsville-old-alice-road-20261208",
   "date": "2026-12-08",
   "agency": "City of Brownsville",
@@ -93,18 +69,6 @@
   "url": "https://www.kristv.com/running-dry/corpus-christi-council-approves-evangeline-laguna-water-rights-closing",
   "src": "KRIS 6 News",
   "pm": true,
-  "db": false
- },
- {
-  "id": "mcallen-commission-cmar-arch-pool-20261214",
-  "date": "2026-12-14",
-  "agency": "City of McAllen",
-  "headline": "Commission approved a $13M CMAR golf course contract, a five-firm architectural services pool and a citywide active transportation plan.",
-  "why": "A new design pool and a federally funded transportation plan point to design and construction work in 2027 and 2028 that may need CM and inspection.",
-  "state": "Approved",
-  "url": "https://app.govly.com/public/signals/276452",
-  "src": "Govly meeting summary",
-  "pm": false,
   "db": false
  },
  {
@@ -320,18 +284,6 @@
   "state": "News report",
   "url": "https://www.planetizen.com/news/2026/10/138628-san-antonio-approves-11-billion-transit-agenda",
   "src": "Planetizen (San Antonio Business Journal)",
-  "pm": false,
-  "db": false
- },
- {
-  "id": "n15",
-  "date": "2026-09-30",
-  "agency": "Joint Base San Antonio",
-  "headline": "USACE awarded Clark Construction $112.8M for BMT Dining and Classroom Facility 4 at JBSA-Lackland",
-  "why": "Construction runs to May 2029; QA, testing and inspection subconsultant roles may open.",
-  "state": "Announced",
-  "url": "https://www.highergov.com/news/clark-construction-wins-113-million-basic-militar-6490126/",
-  "src": "HigherGov",
   "pm": false,
   "db": false
  }

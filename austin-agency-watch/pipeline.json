@@ -226,22 +226,6 @@
   "db": false
  },
  {
-  "id": "ap15",
-  "agency": "Central Texas Regional Mobility Authority",
-  "list": "CTRMA board resolution 25-075",
-  "listdate": "Dec 17, 2025",
-  "url": "https://www.mobilityauthority.com/wp-content/uploads/2026/01/Resolution-No.-25-075-Ranking-firms-183-Added-Capacity-Project.pdf",
-  "item": "183A added capacity, SH 45 to Hero Way: design and construction phase services",
-  "est": "Not stated",
-  "when": "Negotiation authorized Dec 2025",
-  "note": "STV ranked first, then LJA and Volkert; construction-phase services are in the scope.",
-  "src": "CTRMA resolution",
-  "abbr": "CTRM",
-  "pm": false,
-  "scope": "Other",
-  "db": false
- },
- {
   "id": "ap16",
   "agency": "Central Texas Regional Mobility Authority",
   "list": "CTRMA board agenda",
@@ -255,22 +239,6 @@
   "abbr": "CTRM",
   "pm": false,
   "scope": "Other",
-  "db": false
- },
- {
-  "id": "ap17",
-  "agency": "Hays County",
-  "list": "Hays County RFQ 2026-Q01",
-  "listdate": "Posted Oct 30, 2025",
-  "url": "https://www.highergov.com/sl/contract-opportunity/tx-rfq-2026-q01-construction-engineering-57515494/",
-  "item": "Construction engineering and inspection (CE&I) and testing services pool for road projects",
-  "est": "$5M to $20M",
-  "when": "Award expected Jan-Feb 2026",
-  "note": "Pool for county road work; check whether it reopens or adds firms.",
-  "src": "HigherGov listing",
-  "abbr": "HAYS",
-  "pm": false,
-  "scope": "CEI",
   "db": false
  },
  {
@@ -405,22 +373,6 @@
   "note": "CMAR contract with a contractor; context only.",
   "src": "TFC minutes",
   "abbr": "TFC",
-  "pm": false,
-  "scope": "Other",
-  "db": false
- },
- {
-  "id": "ap26",
-  "agency": "City of Georgetown",
-  "list": "Georgetown RFP 202626",
-  "listdate": "Feb 20, 2026",
-  "url": "https://www.highergov.com/sl/contract-opportunity/tx-northlands-water-reclamation-facility-62766014/",
-  "item": "Northlands Water Reclamation Facility (CMAR)",
-  "est": "$50M to $150M",
-  "when": "Final completion by Oct 1, 2030",
-  "note": "CMAR proposals were due Mar 26, 2026.",
-  "src": "HigherGov listing",
-  "abbr": "GTWN",
   "pm": false,
   "scope": "Other",
   "db": false

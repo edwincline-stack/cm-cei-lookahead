@@ -1,17 +1,5 @@
 [
  {
-  "id": "hardin-co-glo-drainage-20261215",
-  "date": "2026-12-15",
-  "agency": "Hardin County",
-  "headline": "Hardin County asks the GLO to move leftover money from six drainage grant projects to new bridge and channel work, and fronts $632,378 for the Lumberton detention project",
-  "why": "Most of the six GLO mitigation drainage projects came in under budget, so new work at Woodrest, Westwood and a road crossing may go out to bid in 2027, which would need inspection and grant-compliance oversight.",
-  "state": "Approved to seek GLO OK",
-  "url": "https://app.govly.com/public/signals/276724.md",
-  "src": "Govly summary of the Dec 15 special meeting",
-  "pm": false,
-  "db": false
- },
- {
   "id": "et1",
   "date": "2026-12-08",
   "agency": "City of Tyler (Tyler Pounds Regional Airport)",
@@ -24,18 +12,6 @@
   "db": false
  },
  {
-  "id": "et2",
-  "date": "2026-12-15",
-  "agency": "City of Beaumont",
-  "headline": "Council authorizes notice of up to $2.485M in certificates of obligation as the local match for a lead service line inventory and replacement program of about $5.7M",
-  "why": "State revolving fund financing with 51% principal forgiveness means replacement construction ahead, a fit for inspection and program support.",
-  "state": "Approved",
-  "url": "https://app.govly.com/public/signals/277739",
-  "src": "Govly summary of the Dec 15 council meeting",
-  "pm": false,
-  "db": false
- },
- {
   "id": "et3",
   "date": "2026-11-30",
   "agency": "Cheniere (Sabine Pass LNG, private)",
@@ -44,18 +20,6 @@
   "state": "News report",
   "url": "https://www.ogj.com/pipelines-transportation/lng/news/55421903/cheniere-approves-6-billion-sabine-pass-lng-phase-1-expansion",
   "src": "Oil & Gas Journal",
-  "pm": false,
-  "db": false
- },
- {
-  "id": "txdot-et-cei-20261204",
-  "date": "2026-12-04",
-  "agency": "TxDOT",
-  "headline": "TxDOT's Dec 4 projected contracts list has three East Texas CEI contracts: SL 390 in Harrison County, SH 99 in the Beaumont District and SH 42 in Gregg County",
-  "why": "These are direct CEI pursuits. SL 390 is in Wave 2 (Dec 2026), SH 99 in Wave 3 (Mar 2027) and SH 42 in Wave 4 (Jun 2027).",
-  "state": "Projected list",
-  "url": "https://www.txdot.gov/business/peps.html",
-  "src": "TxDOT projected contracts list, Dec 4",
   "pm": false,
   "db": false
  },
@@ -156,30 +120,6 @@
   "db": false
  },
  {
-  "id": "dd6-rfq-26019-20261015",
-  "date": "2026-10-15",
-  "agency": "Jefferson County Drainage District No. 6",
-  "headline": "DD6's RFQ 26-019 for construction inspection and materials testing closed Oct 15; no selection seen yet",
-  "why": "A direct inspection and testing procurement at a district with a $28M federally funded drainage job at the award stage.",
-  "state": "Selection pending",
-  "url": "https://www.zabalist.com/bids/agency/D0306",
-  "src": "Zabalist (DD6 bid list)",
-  "pm": false,
-  "db": false
- },
- {
-  "id": "dd6-corley-20261009",
-  "date": "2026-10-09",
-  "agency": "Jefferson County Drainage District No. 6",
-  "headline": "The Corley Diversion drainage project, about $28.1M and GLO-funded, is at the award stage",
-  "why": "Bids opened Aug 10. A federally funded earthwork and drainage job of this size needs inspection, testing and grant-compliance oversight.",
-  "state": "Award pending",
-  "url": "https://projects.constructconnect.com/details/7587630-corley-diversion-project&find_loc=texas-77707",
-  "src": "ConstructConnect",
-  "pm": false,
-  "db": false
- },
- {
   "id": "pa-pavilion-20261103",
   "date": "2026-11-03",
   "agency": "City of Port Arthur",
@@ -248,18 +188,6 @@
   "state": "Under construction",
   "url": "https://ftp.dot.state.tx.us/pub/txdot-info/cmd/cserve/distinfo/cisrpts/004603040.pdf",
   "src": "TxDOT contract information report",
-  "pm": false,
-  "db": false
- },
- {
-  "id": "rrad-ndt-20261013",
-  "date": "2026-10-13",
-  "agency": "USACE Fort Worth District (Red River Army Depot)",
-  "headline": "The Army Corps posts a sources sought for an $8.1M non-destructive testing facility at Red River Army Depot",
-  "why": "Responses were due Nov 13; watch for the solicitation and any construction-phase QA role.",
-  "state": "Sources sought, closed",
-  "url": "https://www.highergov.com/contract-opportunity/sources-sought-sources-sought-other-transaction-w9126g27ra020-p2-520249-r-32ec9/",
-  "src": "HigherGov (SAM.gov mirror)",
   "pm": false,
   "db": false
  },

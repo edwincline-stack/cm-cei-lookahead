@@ -15,21 +15,6 @@
   "db": false
  },
  {
-  "id": "wtx-ama-jan12",
-  "sort": "2027-01-12",
-  "when": "Jan 12",
-  "agency": "City of Amarillo",
-  "title": "Council final reading on 47-acre airport reinvestment zone",
-  "kind": "Vote",
-  "status": "Final reading scheduled",
-  "note": "Second reading of Ordinance 8284 for a proposed manufacturing project near the airport; a tax abatement may follow.",
-  "checked": "2026-12-17",
-  "url": "https://app.govly.com/public/signals/272466",
-  "src": "Govly summary of Dec 8 council",
-  "pm": false,
-  "db": false
- },
- {
   "id": "wtx-pbmpo-jan21",
   "sort": "2027-01-21",
   "when": "Jan 21",

@@ -1,21 +1,5 @@
 [
  {
-  "id": "tx-sl390-cei",
-  "agency": "TxDOT",
-  "list": "TxDOT projected consultant contracts list",
-  "listdate": "Dec 4, 2026",
-  "url": "https://www.txdot.gov/business/peps.html",
-  "item": "CEI, Atlanta District: SL 390, new location for I-369, Harrison County",
-  "est": "Value not listed",
-  "when": "Wave 2, Dec 2026",
-  "note": "Pre-proposal meeting held Dec 1.",
-  "src": "TxDOT PEPS page",
-  "abbr": "TxD",
-  "pm": false,
-  "scope": "CEI",
-  "db": false
- },
- {
   "id": "tx-sh99-cei",
   "agency": "TxDOT",
   "list": "TxDOT projected consultant contracts list",
@@ -256,22 +240,6 @@
   "db": false
  },
  {
-  "id": "dd6-testing",
-  "agency": "Jefferson County Drainage District No. 6",
-  "list": "DD6 solicitations",
-  "listdate": "Oct 15, 2026",
-  "url": "https://www.zabalist.com/bids/agency/D0306",
-  "item": "RFQ 26-019: construction inspection and materials testing services",
-  "est": "Not stated",
-  "when": "Closed Oct 15; selection pending",
-  "note": "Pairs with the $28.1M Corley Diversion.",
-  "src": "Zabalist",
-  "abbr": "DD6",
-  "pm": false,
-  "scope": "CEI",
-  "db": false
- },
- {
   "id": "snnd-channel",
   "agency": "Sabine-Neches Navigation District",
   "list": "Sabine-Neches Waterway channel improvement",
@@ -283,22 +251,6 @@
   "note": "The district says it will take over remaining construction from USACE, so owner-side oversight may grow.",
   "src": "SNND press release",
   "abbr": "SNND",
-  "pm": false,
-  "scope": "Other",
-  "db": false
- },
- {
-  "id": "usace-orange",
-  "agency": "USACE Galveston District",
-  "list": "Orange County coastal storm risk management",
-  "listdate": "May 12, 2026",
-  "url": "https://www.highergov.com/contract/W912HY20D0001-W912HY26FA031/",
-  "item": "Design of the first Orange County levee and floodwall construction contract (OC01)",
-  "est": "$5.5M design task order",
-  "when": "Design through Dec 2026",
-  "note": "Construction procurement should follow.",
-  "src": "HigherGov",
-  "abbr": "USACE",
   "pm": false,
   "scope": "Other",
   "db": false

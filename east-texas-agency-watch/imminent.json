@@ -15,36 +15,6 @@
   "db": false
  },
  {
-  "id": "txdot-sl390-cei",
-  "sort": "2026-12-31",
-  "when": "Dec 2026 (Wave 2)",
-  "agency": "TxDOT Atlanta District",
-  "title": "CEI for SL 390 (I-369 new location), Harrison County",
-  "kind": "Expected",
-  "status": "Projected advertisement",
-  "note": "Pre-proposal meeting was Dec 1 at the Atlanta District office; no RFP or due date found yet.",
-  "checked": "2026-12-19",
-  "url": "https://www.txdot.gov/business/peps.html",
-  "src": "TxDOT projected contracts list, Dec 4",
-  "pm": false,
-  "db": false
- },
- {
-  "id": "bmt-council-20270112",
-  "sort": "2027-01-12",
-  "when": "Jan 12, 2027",
-  "agency": "City of Beaumont",
-  "title": "City Council meeting with an item carried over from Dec 15",
-  "kind": "Meeting",
-  "status": "Scheduled",
-  "note": "The postponed item's subject isn't shown; check the agenda for bond-program items.",
-  "checked": "2026-12-19",
-  "url": "https://app.govly.com/public/meetings/147443",
-  "src": "Govly meeting summary",
-  "pm": false,
-  "db": false
- },
- {
   "id": "txk-council-20270111",
   "sort": "2027-01-11",
   "when": "Jan 11, 2027, 6 PM",
