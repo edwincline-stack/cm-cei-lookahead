@@ -15,21 +15,6 @@
   "db": false
  },
  {
-  "id": "wilco-abate",
-  "sort": "2026-12-22",
-  "when": "Dec 22, 9:30 AM",
-  "agency": "Williamson County",
-  "title": "Commissioners Court vote on Blue Origin ($650M, Hutto) and Aalo ($56M, Georgetown) tax abatements",
-  "kind": "Vote",
-  "status": "Set for vote",
-  "note": "About $706M in new industrial construction; the vote signals private owner's rep and testing work in eastern Williamson County.",
-  "checked": "2026-12-17",
-  "url": "https://myneighborhoodnews.com/williamson-county-commissioners-court-recap-new-jail-location-reconsidered-650-million-hutto-project-road-improvements-and-park-upgrades",
-  "src": "My Neighborhood News recap, Nov 19",
-  "pm": false,
-  "db": false
- },
- {
   "id": "samsung-fab2",
   "sort": "2026-12-31",
   "when": "End of 2026",
