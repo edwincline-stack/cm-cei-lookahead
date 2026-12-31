@@ -1,5 +1,86 @@
 [
  {
+  "id": "ntta-20261118",
+  "date": "2026-11-18",
+  "agency": "NTTA",
+  "headline": "NTTA's posted Nov 18 Board minutes confirm approval to advertise construction of the Dallas North Tollway widening, IH 635 to the Bush Turnpike",
+  "why": "With construction cleared to advertise, NTTA's separate CM, CEI and materials testing selections for this widening could follow in the next few months, as on its earlier widenings.",
+  "state": "Approved, minutes posted",
+  "url": "https://www.ntta.org/sites/default/files/2026-12/11.18.26%20Board.pdf",
+  "src": "NTTA Nov 18 Board minutes",
+  "pm": false
+ },
+ {
+  "id": "greenville-isd-early-childhood-center-20261225",
+  "date": "2026-12-25",
+  "agency": "Greenville ISD",
+  "headline": "Greenville ISD registers a $46.3M early childhood center with the state, news report says",
+  "why": "A new school building starting Feb 2027 and running to mid-2028; a district this size may bring in an owner's rep, and the job will need materials testing.",
+  "state": "State filing, news report",
+  "url": "https://dfwdailybrief.com/dfw-construction-filings-roundup-december-18-25-2026/",
+  "src": "DFW Daily Brief filings roundup",
+  "pm": false
+ },
+ {
+  "id": "collin-college-health-science-center-20261225",
+  "date": "2026-12-25",
+  "agency": "Collin College",
+  "headline": "Collin College registers a $13.5M renovation of its Frisco Health Science Center third floor, news report says",
+  "why": "Work is set for Aug 2027 to Jan 2028, a likely CMAR job with room for owner's rep or inspection support.",
+  "state": "State filing, news report",
+  "url": "https://dfwdailybrief.com/dfw-construction-filings-roundup-december-18-25-2026/",
+  "src": "DFW Daily Brief filings roundup",
+  "pm": false
+ },
+ {
+  "id": "evocative-plano-dal6-20261225",
+  "date": "2026-12-25",
+  "agency": "Evocative (private)",
+  "headline": "Evocative registers a $21.1M data hall fit-out at its DAL6 site in Plano, news report says",
+  "why": "A private data center build-out in 2027; owners of these often hire owner's reps or inspection help.",
+  "state": "State filing, news report",
+  "url": "https://dfwdailybrief.com/dfw-construction-filings-roundup-december-18-25-2026/",
+  "src": "DFW Daily Brief filings roundup",
+  "pm": false
+ },
+ {
+  "id": "txdot-20261218",
+  "date": "2026-12-18",
+  "agency": "TxDOT",
+  "headline": "TxDOT updates its projected consultant contracts list on Dec 18, 2026: 1 dropped off, 1 changed, 0 added or moved",
+  "why": "The Atlanta District CEI contract for SL 390 (IH 369 new location) in Harrison County came off the list, so East Texas has one fewer CEI pursuit. Nothing changed for CM, program management or Dallas and Fort Worth.",
+  "changes_label": "Changes",
+  "changes": "Dropped off: CEI, Atlanta, SL 390 (IH 369 new location), Harrison County (was Dec 2026, 1 contract)\nChanged: Traffic engineering and ITS, El Paso, now covers El Paso and Odessa districts, 5 contracts (was 3), max value $3M (Dec 2026)",
+  "state": "Projected list",
+  "url": "https://www.txdot.gov/business/peps.html",
+  "src": "TxDOT PEPS page",
+  "pm": false
+ },
+ {
+  "id": "dallas-county-central-trail-rebid-20261215",
+  "date": "2026-12-15",
+  "agency": "Dallas County",
+  "headline": "Commissioners reject all bids for the Central Trail Extension and plan to advertise it again",
+  "why": "The trail goes back out to bid with revised specs in early 2027; construction inspection and testing follow the award.",
+  "state": "Bids rejected, to re-advertise",
+  "url": "https://www.dallascounty.org/Assets/uploads/docs/county-clerk/official-legal-notices/12-15-2026%20Dallas%20County%20Commissioners%20Court%20and%20Executive%20Session%20with%20Addendums%20Agenda.pdf",
+  "src": "Dallas County court agenda, Purchasing item 26",
+  "pm": false
+ },
+ {
+  "id": "txdot-20261217",
+  "date": "2026-12-17",
+  "agency": "TxDOT",
+  "headline": "TxDOT updates its projected consultant contracts list on Dec 17, 2026: 1 added, 6 dropped off, 0 moved",
+  "why": "The one addition is a Dallas District schematic and environmental contract for Loop 9 Segment C, IH 45 to IH 20, set for March 2027. Two Houston NHHIP CEI contracts (Segment 3A and Segment 3C-3) came off the list; nothing new for CEI, CM or program management.",
+  "changes_label": "Changes",
+  "changes": "Dropped off: CEI, Houston, IH 69 SH 288 to Spur 527 (NHHIP Segment 3A) (was Dec 2026)\nDropped off: CEI, Houston, NHHIP Segment 3C-3, IH 10 west of White Oak Bayou to McKee (was Dec 2026)\nAdded: Schematic and environmental, Dallas, SL 9 Segment C, IH 45 to IH 20 (Mar 2027, 1 contract)\nDropped off: Engineering, Project Finance and Toll Operations, toll planning, engineering and oversight (was Dec 2026, 2 contracts, max value $7.5M)\nDropped off: Materials, Materials and Tests Division, contractor option to Item 6 (was Dec 2026, 4 contracts, max value $75K)\nDropped off: Materials, Materials and Tests Division, asphalt binder quality monitoring (was Dec 2026, 1 contract, max value $5M)\nDropped off: Procurement engineering, Alternative Delivery Division, procurement engineering for alternative delivery (was Dec 2026, 2 contracts, max value $20M)",
+  "state": "Projected list",
+  "url": "https://www.txdot.gov/business/peps.html",
+  "src": "TxDOT PEPS page",
+  "pm": false
+ },
+ {
   "id": "trwd-ipl-owners-advisor-20261215",
   "date": "2026-12-15",
   "agency": "Tarrant Regional Water District",
