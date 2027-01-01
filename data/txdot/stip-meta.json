@@ -4,11 +4,11 @@
  "revision": {
   "source": "https://tableau.txdot.gov/views/STIP2027-2030DataTable-HighwayProjectNov26Rev/eSTIPData",
   "revision": "November 2026 revision",
-  "projects": 265,
-  "export_rows": 2025,
+  "projects": 264,
+  "export_rows": 2000,
   "regions": {
    "austin": 13,
-   "houston": 21,
+   "houston": 20,
    "north-texas": 132,
    "san-antonio": 19,
    "texas-statewide": 76,
